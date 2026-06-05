@@ -1,0 +1,7 @@
+[project]
+name = "projectlugog"
+version = "0.1.0"
+description = "Project Lugog is an personalized AI assistant"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
