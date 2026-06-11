@@ -1,8 +1,10 @@
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from dotenv import load_dotenv
+from datetime import date
 
 from .routes.index import index
+from .services.log_service import write_log
 
 load_dotenv()
 
@@ -18,6 +20,8 @@ def global_exception_handler(req : Request, exe : Exception):
             "message" : str(exe)
         }
     )
+
+write_log(1, f"Backend Logs : {date.today()}")
 
 app.include_router(
     index,

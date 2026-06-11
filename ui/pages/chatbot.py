@@ -13,7 +13,7 @@ def chatbot():
 
     user_input = st.chat_input("Ask a question")
 
-    audio_input = st.audio_input()
+    # audio_input = st.audio_input()
 
     if user_input:
         st.session_state.messages.append({
