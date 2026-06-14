@@ -3,14 +3,14 @@ from .log_service import write_log
 
 class summary_service:
     
-    def summarize(self, old_summary,messages):
+    async def summarize(self, old_summary,messages):
         text = ""
 
         for msg in messages:
             text += f"{msg['role']}: {msg['content']}\n"
 
         prompt = f"""
-You are maintaining memory for a personal AI assistant.
+You are an expert conversation summarizer for a personal AI assistant.
 
 Current Memory:
 {old_summary}
@@ -18,27 +18,60 @@ Current Memory:
 Recent Conversation:
 {text}
 
-Update the memory.
+Your task is to analyze the conversation and produce a concise memory summary.
 
-Keep only:
-- user preferences
-- user goals
-- user projects
-- user habits
-- personal information explicitly shared
-- long-term context that will help future conversations
+Focus on extracting:
 
-Do NOT store:
-- general knowledge
-- definitions
-- explanations
-- facts that can be looked up later
-- temporary discussion details
+1. User Goals
+   - Long-term objectives
+   - Ongoing tasks or projects
+   - Problems the user is trying to solve
 
-Return concise memory only.
+2. User Interests
+   - Topics the user frequently discusses
+   - Technologies, hobbies, domains, or fields of interest
+
+3. User Preferences
+   - Preferred tools, frameworks, workflows, communication styles, etc.
+
+4. Recurring Topics
+   - Subjects appearing repeatedly across messages
+
+5. Active Projects
+   - Current applications, systems, products, or initiatives the user is working on
+
+Rules:
+- Summarize, do not copy conversation messages.
+- Do not include assistant responses unless they reveal user intent.
+- Ignore one-off factual questions.
+- Ignore definitions, explanations, and general knowledge requests.
+- Ignore temporary details unless they are part of an ongoing project.
+- Merge similar information into a single concise statement.
+- Keep the memory compact and useful for future conversations.
+- If no new long-term information is found, return the existing memory unchanged.
+
+Output Format:
+
+User Goals:
+- ...
+
+Active Projects:
+- ...
+
+Interests:
+- ...
+
+Preferences:
+- ...
+
+Recurring Topics:
+- ...
+
+Updated Memory Summary:
+<final concise memory paragraph>
 """
         model = model_service()
-        summary = model.genreate(prompt)
+        summary = await model.genreate(prompt)
         write_log(1, f"Summary Text : {text}")
         write_log(1, f"summary : {summary.json()['response']}")
 

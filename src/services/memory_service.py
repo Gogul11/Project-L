@@ -7,10 +7,14 @@ class chat_memory_service:
     MAX_MESSAGES = 20
     THRESHOLD = 10
     summary = ""
+    summary_running = False
 
     def __init__(self, msg_len):
         self.MAX_MESSAGES = msg_len
         self.THRESHOLD = msg_len // 2
+        self.conversation = []
+        self.summary = ""
+        self.summary_running = False
 
     def add_user_message(self, msg):
         self.conversation.append({
@@ -27,17 +31,24 @@ class chat_memory_service:
     def get_conversation(self):
         return self.conversation[-self.MAX_MESSAGES:]
     
-    def update_summary_if_needed(self):
-        if(len(self.conversation) > self.MAX_MESSAGES):
-            write_log(1, "Summary Updated")
-            sum_mod = summary_service()
-            
-            old_messages = self.conversation[:self.THRESHOLD]
-            new_summary = sum_mod.summarize(self.summary, old_messages)
+    async def update_summary_if_needed(self):
+        if self.summary_running:
+            return
+        
+        self.summary_running = True
+        try:
+            if(len(self.conversation) > self.MAX_MESSAGES):
+                write_log(1, "Summary Updated")
+                sum_mod = summary_service()
+                
+                old_messages = self.conversation[:self.THRESHOLD]
+                new_summary = await sum_mod.summarize(self.summary, old_messages)
 
-            self.summary = new_summary
+                self.summary = new_summary
 
-            self.conversation = self.conversation[self.THRESHOLD:]
+                self.conversation = self.conversation[self.THRESHOLD:]
+        finally:
+            self.summary_running = False
         
     def build_context(self):
         messages = []
