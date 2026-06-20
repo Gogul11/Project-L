@@ -2,7 +2,7 @@ import streamlit as st
 from api.chat_api import chat_api_call
 import time
 
-def chatbot():
+async def chatbot():
 
     if "messages" not in st.session_state:
         st.session_state.messages = []
@@ -26,7 +26,7 @@ def chatbot():
 
         with st.chat_message("assistant"):
             with st.spinner("Thinking..."):
-                bot_reply = chat_api_call(user_input)
+                bot_reply = await chat_api_call(user_input)
 
             st.write(bot_reply["message"])
 

@@ -1,45 +1,22 @@
-import requests
-import os
-from dotenv import load_dotenv
-import asyncio
+import httpx
+from ..repository.chat_repository import Chat_repository
 
-from ..services.memory_service import chat_memory_service
-from ..services.model_service import model_service
-from ..services.log_service import write_log
+async def create_chat_controller():
+    repo = Chat_repository()
 
-load_dotenv()
-OLLAMA_URL = os.getenv("OLLAMA_URL")
+    chat_id = repo.create_chat()
 
-conv_obj = chat_memory_service(12)
+    return{
+        "success" : True,
+        "chat_id" : chat_id
+    }
+    
+async def get_all_chat_controller():
+    repo = Chat_repository()
 
-async def modelController(prompt : str):
+    chats = await repo.get_all_chat()
 
-    # response = requests.post(
-    #     OLLAMA_URL,
-    #     json={
-    #         "model" : "qwen-local:latest",
-    #         "prompt" : prompt,
-    #         "stream" : False
-    #     }
-    # )
-    write_log(1, f"Prompt : {prompt}")
-
-    conv_obj.add_user_message(prompt)
-    # conv_obj.update_summary_if_needed()
-
-    context = conv_obj.build_context()
-    write_log(1, f"Current Context : {context}")
-
-    model = model_service()
-
-    response = await model.chat(context)
-    write_log(1, f"Response : {response.json()}")
-
-    data = response.json()
-
-    conv_obj.add_assistant_message(data["message"]["content"])
-    asyncio.create_task(
-        conv_obj.update_summary_if_needed()
-    ) 
-
-    return data["message"]["content"]
+    return {
+        "success" : True,
+        "chats" : chats
+    }

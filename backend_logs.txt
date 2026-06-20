@@ -255,3 +255,174 @@ The user is working on a personal project to develop and integrate AI functional
 Prompt : list the chat questions i asked so far
 Current Context : [{'role': 'system', 'content': 'Conversation Summary :### Updated Memory Summary:\nThe user is working on a personal project to develop and integrate AI functionalities (chatbots, personalized recommendations) into a new website. The user shows interest in both the technical aspects of web development and specific AI tools like Dialogflow for chatbots and Algolia for recommendations. The user prefers using open-source solutions or third-party APIs when possible to reduce development time. Key recurring topics include challenges faced during website development and integration of AI technologies into web applications.'}, {'role': 'user', 'content': 'what is the full form of IOT'}, {'role': 'assistant', 'content': 'The term "IOT" stands for **Internet of Things** (IoT). It refers to a system of interconnected devices, vehicles, home appliances, and other electronics that are able to exchange data over the internet.\n\n### Key Components:\n- **Interconnected Devices**: Smart sensors, smart cameras, wearables, routers, IoT gateways, etc.\n- **Smart Sensors and Actuators**: Devices capable of sensing physical phenomena (temperature, light, motion, etc.) or controlling other devices (on/off switches).\n- **IoT Gateways and Central Servers**: Platforms that aggregate data from various IoT devices, provide analytics, and manage network communications.\n\n### Applications:\n- **Home Automation**: Smart thermostats, smart lighting systems, security cameras.\n- **Industrial Automation**: Monitoring machinery in factories, tracking inventory levels.\n- **Healthcare**: Remote patient monitoring, drug adherence reminders, medical equipment tracking.\n- **Retail**: Inventory management, customer analytics, personalized marketing.\n- **Transportation**: Connected vehicles, fleet management, traffic control.\n\n### Benefits:\n- **Improved Efficiency and Productivity**: Automation of tasks, reduced manual intervention.\n- **Enhanced Safety and Security**: Real-time monitoring, predictive maintenance, security protocols.\n- **Data Insights**: Collecting and analyzing data to make informed decisions.\n\nIoT is transforming various industries by creating smart environments that are connected, data-driven, and responsive. It has the potential to revolutionize how we live, work, and interact with our surroundings.'}, {'role': 'user', 'content': 'My name is LUgog'}, {'role': 'assistant', 'content': 'It seems there might be a typo in your username. Did you mean "LUogo" or something similar? If you intended to use a specific username, please clarify it for me so I can assist you better.\n\nIf you have any questions about integrating AI into your website, implementing NLP functionalities, or any other related topics, feel free to ask!'}, {'role': 'user', 'content': 'what project i am working on now ?'}, {'role': 'assistant', 'content': 'Based on the information you provided earlier:\n\n- You are currently working on a personal project to develop and integrate AI functionalities (chatbots, personalized recommendations) into a new website.\n\n### Specific Details:\n1. **Project Name**: A personal project.\n2. **Primary Goal**: To enhance user experience through integrated AI technologies.\n3. **Technologies Used**:\n   - Focuses on web development with unique features like chatbots and personalized recommendations.\n4. **Interests**:\n   - Web development, specifically creating custom websites with unique features.\n   - Artificial Intelligence (AI) technologies and their applications in enhancing user interactions on websites.\n\n### Current Work:\n- You are developing a new website from scratch that will leverage AI to provide chatbot functionality and personalized recommendations for users.\n\nIf you need more detailed guidance or specific steps to move forward, feel free to ask!'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Lugog.'}, {'role': 'user', 'content': 'list the chat questions i asked so far'}]
 Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-14T14:18:06.882913006Z', 'message': {'role': 'assistant', 'content': 'Based on the conversation summary and your username "LUgog", it seems you were asking about project details related to integrating AI functionalities into a website, particularly focusing on chatbots and personalized recommendations.\n\nHere’s a list of the chat questions you’ve asked so far:\n\n1. **What is the full form of IOT?**\n2. **My name is LUgog**\n\nIf you want to know more about specific project details or have additional questions related to integrating AI into your website, feel free to ask!'}, 'done': True, 'done_reason': 'stop', 'total_duration': 57155397213, 'load_duration': 303615205, 'prompt_eval_count': 735, 'prompt_eval_duration': 29487813000, 'eval_count': 104, 'eval_duration': 27287014000}
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+/api/chat/reply route called
+Prompt : hi
+Current Context : [{'role': 'user', 'content': 'hi'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-14T18:20:11.512058166Z', 'message': {'role': 'assistant', 'content': 'Hello! How can I assist you today? Is there something specific you would like to know or talk about?'}, 'done': True, 'done_reason': 'stop', 'total_duration': 11174453646, 'load_duration': 5329443060, 'prompt_eval_count': 30, 'prompt_eval_duration': 1550062000, 'eval_count': 23, 'eval_duration': 4288883000}
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+/api/chat/reply route called
+Prompt : Hi
+Backend Logs : 2026-06-14
+/api/chat/reply route called
+Prompt : hi
+Current Context : [{'role': 'user', 'content': 'hi'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-14T18:21:42.352393219Z', 'message': {'role': 'assistant', 'content': 'Hello! How can I assist you today? Is there something in particular you would like to know or talk about?'}, 'done': True, 'done_reason': 'stop', 'total_duration': 6539679285, 'load_duration': 213478416, 'prompt_eval_count': 30, 'prompt_eval_duration': 209728000, 'eval_count': 24, 'eval_duration': 6111262000}
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+/api/chat/reply route called
+Prompt : Hi
+Current Context : [{'role': 'user', 'content': 'Hi'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-14T18:27:33.277873998Z', 'message': {'role': 'assistant', 'content': "Hello! How can I assist you today? Is there something specific you'd like to know or discuss?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 14048385539, 'load_duration': 5311833013, 'prompt_eval_count': 30, 'prompt_eval_duration': 2543355000, 'eval_count': 22, 'eval_duration': 6187899000}
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-14
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+Backend Logs : 2026-06-15
+/api/chat/reply route called
+Prompt : Hi
+Current Context : [{'role': 'user', 'content': 'Hi'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-14T18:38:17.251546469Z', 'message': {'role': 'assistant', 'content': 'Hello! How can I assist you today? Is there something specific you would like to know or discuss?'}, 'done': True, 'done_reason': 'stop', 'total_duration': 12859725497, 'load_duration': 5054328936, 'prompt_eval_count': 30, 'prompt_eval_duration': 2113661000, 'eval_count': 22, 'eval_duration': 5686692000}
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20
+Backend Logs : 2026-06-20

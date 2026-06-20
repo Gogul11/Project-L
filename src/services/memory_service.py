@@ -1,7 +1,11 @@
+import asyncio
+
 from .model_service import model_service
 from .summarize_service import summary_service
 from .log_service import write_log
+from ..repository.chat_repository import Chat_repository
 
+repo = Chat_repository()
 class chat_memory_service:
     conversation = []
     MAX_MESSAGES = 20
@@ -21,12 +25,26 @@ class chat_memory_service:
             "role" : "user",
             "content" : msg
         })
+
+        asyncio.create_task(
+            repo.add_chat_message({
+                "role" : "user",
+                "content" : msg
+            })
+        )
     
     def add_assistant_message(self, msg):
         self.conversation.append({
             "role" : "assistant",
             "content" : msg
         })
+        
+        asyncio.create_task(
+            repo.add_chat_message({
+                "role" : "assistant",
+                "content" : msg
+            })
+        )
 
     def get_conversation(self):
         return self.conversation[-self.MAX_MESSAGES:]
