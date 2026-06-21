@@ -2,6 +2,7 @@ from ..services.db.db_service import conn
 
 class Chat_repository:
 
+    #Create a new Chat
     def create_chat(self):
         cursor = conn.cursor()
 
@@ -17,10 +18,10 @@ class Chat_repository:
 
         return cursor.lastrowid
     
-    async def add_chat_message(self, conv):
+    #Add chat message
+    async def add_chat_message(self, conv, chat_id):
         role = conv["role"]
         message = conv["content"]
-        chat_id = 1
         cursor = conn.cursor()
 
         cursor.execute(
@@ -33,6 +34,7 @@ class Chat_repository:
 
         conn.commit()
 
+    #Get all chat
     async def get_all_chat(self):
         cursor = conn.cursor()
 
@@ -44,3 +46,18 @@ class Chat_repository:
         chats = cursor.fetchall()
         conn.commit()
         return chats
+    
+    #Get Chat message
+    async def get_messages(self, chat_id):
+        cursor = conn.cursor()
+
+        cursor.execute(
+            """
+                SELECT * FROM  messages where chat_id = (?)
+        """,(chat_id,))
+
+        messages = cursor.fetchall()
+
+        conn.commit()
+
+        return messages

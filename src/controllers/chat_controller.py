@@ -20,3 +20,13 @@ async def get_all_chat_controller():
         "success" : True,
         "chats" : chats
     }
+
+async def get_message(chat_id):
+    repo = Chat_repository()
+    
+    message = await repo.get_messages(chat_id)
+
+    return {
+        "success" : True,
+        "message" : message
+    }

@@ -12,7 +12,7 @@ OLLAMA_URL = os.getenv("OLLAMA_URL")
 
 conv_obj = chat_memory_service(12)
 
-async def modelController(prompt : str):
+async def modelController(prompt : str, chat_id : int):
 
     # response = requests.post(
     #     OLLAMA_URL,
@@ -24,7 +24,7 @@ async def modelController(prompt : str):
     # )
     write_log(1, f"Prompt : {prompt}")
 
-    conv_obj.add_user_message(prompt)
+    conv_obj.add_user_message(prompt, chat_id)
     # conv_obj.update_summary_if_needed()
 
     context = conv_obj.build_context()
@@ -37,7 +37,7 @@ async def modelController(prompt : str):
 
     data = response.json()
 
-    conv_obj.add_assistant_message(data["message"]["content"])
+    conv_obj.add_assistant_message(data["message"]["content"], chat_id)
     asyncio.create_task(
         conv_obj.update_summary_if_needed()
     ) 

@@ -20,7 +20,7 @@ class chat_memory_service:
         self.summary = ""
         self.summary_running = False
 
-    def add_user_message(self, msg):
+    def add_user_message(self, msg, chat_id):
         self.conversation.append({
             "role" : "user",
             "content" : msg
@@ -30,10 +30,10 @@ class chat_memory_service:
             repo.add_chat_message({
                 "role" : "user",
                 "content" : msg
-            })
+            }, chat_id)
         )
     
-    def add_assistant_message(self, msg):
+    def add_assistant_message(self, msg, chat_id):
         self.conversation.append({
             "role" : "assistant",
             "content" : msg
@@ -43,7 +43,7 @@ class chat_memory_service:
             repo.add_chat_message({
                 "role" : "assistant",
                 "content" : msg
-            })
+            }, chat_id)
         )
 
     def get_conversation(self):
