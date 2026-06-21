@@ -49,18 +49,18 @@ class chat_memory_service:
     def get_conversation(self):
         return self.conversation[-self.MAX_MESSAGES:]
     
-    async def update_summary_if_needed(self):
+    async def update_summary_if_needed(self, chat_id):
         if self.summary_running:
             return
         
         self.summary_running = True
         try:
-            if(len(self.conversation) > self.MAX_MESSAGES):
+            if(len(self.conversation) >= self.MAX_MESSAGES):
                 write_log(1, "Summary Updated")
                 sum_mod = summary_service()
                 
                 old_messages = self.conversation[:self.THRESHOLD]
-                new_summary = await sum_mod.summarize(self.summary, old_messages)
+                new_summary = await sum_mod.summarize(self.summary, old_messages, chat_id)
 
                 self.summary = new_summary
 

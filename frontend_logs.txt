@@ -1,1 +1,225 @@
 Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called DSA Chat Id : 1
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called full form of DL Chat Id : 1
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called Hello  Chat Id : 1
+Response {'status': True, 'message': "Hello! How can I assist you today? Do you have any specific questions or topics you'd like to discuss?"}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called hi my name is Gogul  Chat Id : 1
+Response {'status': True, 'message': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': "'coroutine' object has no attribute 'append'"}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': "'coroutine' object has no attribute 'append'"}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': "'coroutine' object has no attribute 'add_user_message'"}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': 'no such column: summary'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': 'no such column: chat_summaries'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': 'no such column: id'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': 'no such column: id'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': 'tuple index out of range'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is Gogul.'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 2
+Response {'status': True, 'message': "I'm sorry, but as an AI language model, I don't have access to information about your identity or personal details such as your name. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is Gogul.'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called my name is lugog  Chat Id : 2
+Response {'status': True, 'message': 'Sure! You mentioned your name as "lugog." How may I assist you today?'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is the full for AI , make it short and neat  Chat Id : 1
+Response {'status': True, 'message': 'AI stands for Artificial Intelligence.'}
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is a DOG   Chat Id : 2
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Response {'status': True, 'message': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}
+Response {'status': True, 'message': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 2
+Response {'status': True, 'message': "I'm sorry, but as an AI language model, I don't have access to your personal information or ability to identify names unless you tell me explicitly. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is first chat query given to you  Chat Id : 1
+Response {'status': True, 'message': 'The first chat query given to me was: "What is my name?"'}
+Frontend Logs : 2026-06-21
+Chat API Called your reply for that question is   Chat Id : 1
+Response {'status': True, 'message': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is first question i asked  Chat Id : 2
+Response {'status': True, 'message': "I'm unable to determine the exact first question you asked as I don't have access to your previous conversations or session history. Each conversation starts anew when you interact with me.\n\nIf you could provide more context about what we've discussed so far, or if you remember a specific question that started our conversation, I would be able to help you better. \n\nPlease let me know how we can proceed!"}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}
+Frontend Logs : 2026-06-21
+Chat API Called my name is GOGUL  Chat Id : 1
+Response {'status': True, 'message': 'Hello GOGUL! How may I assist you today?'}
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is GOGUL.'}
+Frontend Logs : 2026-06-21
+Chat API Called what is the full form of AI  Chat Id : 1
+Response {'status': True, 'message': 'The full form of AI is Artificial Intelligence.'}
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called hello  Chat Id : 1
+Response {'status': True, 'message': 'Hello! How can I assist you today?'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called my name is gogul   Chat Id : 1
+Response {'status': True, 'message': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}
+Frontend Logs : 2026-06-21
+Chat API Called what is my aim  Chat Id : 1
+Response {'status': True, 'message': 'It seems there might be a misunderstanding in your query. "Aim" typically refers to a specific goal or objective that one wants to achieve. However, it looks like you might have meant something else or used the wrong word. Could you please clarify what you\'re referring to? For example:\n\n- If you want to know about your aspirations (what you aim to achieve in life), we can discuss that.\n- If you\'re asking for a general definition of "aim," I\'ve provided it above.\n\nPlease let me know how I can assist you further.'}
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is GOGUL.'}
+Frontend Logs : 2026-06-21
+Chat API Called geneate a poem for my name  Chat Id : 1
+Response {'status': True, 'message': "Certainly! Here's a poetic tribute to your name, GOGUL:\n\nIn the whispering breeze,\nA name untold, unbound,\nGogul, where does it lead?\nTo lands of lore and song.\n\nWhispers in the night,\nThrough shadows softly sung,\nGogul, how deep you are,\nIn tales that hold their crown.\n\nYour letters dance together,\nCrafted to create a new,\nIn every syllable,\nA mystery we pursue.\n\nBound by the stars above,\nWith secrets only found\nBy those who dare to seek,\nWhat Gogul truly is.\n\nMay your name inspire,\nAs it was crafted in time,\nGogul, forever shining,\nIn realms both known and sublime."}
+Frontend Logs : 2026-06-21
+Chat API Called what my name describes find the meaning  Chat Id : 1
+Response {'status': True, 'message': 'To better understand what your name "GOGUL" might describe and its potential meanings, let\'s break it down:\n\n### Breaking Down "GOGUL":\n- **G**: This can have several connotations depending on how it is used.\n- **O**: A common letter with various interpretations in names.\n- **G**: Similar to the first letter.\n- **U**: Another versatile letter often associated with positivity and growth.\n- **L**: Often related to light, life, or luck.\n\n### Potential Meanings:\n1. **G** - Might symbolize strength, power, or leadership. It can also represent a strong character trait or a dominant personality.\n2. **O** - Can signify openness, honesty, or adaptability. It might suggest someone who is easy to communicate with and flexible in their approach.\n3. **G** - Similar to the first letter, it could reinforce themes of strength or power.\n4. **U** - Often associated with positivity and luck. It can indicate a person who has an optimistic outlook on life and believes in good fortune.\n5. **L** - Might represent lightness, clarity, or illumination. It could suggest someone who is insightful, bright, or straightforward.\n\n### Overall Interpretation:\nCombining these interpretations, "GOGUL" might describe someone who embodies strength, openness, positivity, and a clear, optimistic outlook with a powerful and dominant personality trait.\n\n### Further Considerations:\n- **Historical Context**: The name\'s origin might provide additional layers of meaning.\n- **Cultural Significance**: Depending on the culture or region where you were named, certain letters might have specific connotations not listed here.\n\nIf you have any specific cultural or linguistic context about your name "GOGUL," please let me know!'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': False, 'message': 'tuple index out of range'}
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Frontend Logs : 2026-06-21
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is GOGUL.'}

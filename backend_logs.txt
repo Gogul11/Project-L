@@ -11,3 +11,563 @@ Backend Logs : 2026-06-21
 Backend Logs : 2026-06-21
 Backend Logs : 2026-06-21
 Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : DSA
+Current Context : [{'role': 'user', 'content': 'DSA'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T09:34:06.302714214Z', 'message': {'role': 'assistant', 'content': 'DSA stands for Digital Signature Algorithm. It is primarily used in cryptography to provide digital signatures which ensure the authenticity and integrity of data.\n\nDigital signatures use public key infrastructure (PKI), meaning they involve both a private key and a corresponding public key. The signature allows others to verify that it was indeed created by the owner of the private key, and also ensures that the message has not been tampered with during transmission or storage.\n\nThere are several types of DSA algorithms available:\n\n1. **NIST FIPS 186-3** - This is a specific version for U.S. government use. It defines parameters such as modulus size (usually 2048 bits), prime p, and base g.\n   \n2. **ISO/IEC 9796-2 Part 2** - Another standard that includes DSA.\n\nDSA was initially defined in 1991 by NIST (National Institute of Standards and Technology) as part of their Digital Signature Standard (DSS). The algorithm is based on the difficulty of computing discrete logarithms in a finite field, which is believed to be hard if done correctly.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 68621944503, 'load_duration': 6602164363, 'prompt_eval_count': 30, 'prompt_eval_duration': 2006516000, 'eval_count': 232, 'eval_duration': 60007916000}
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : full form of DL
+Current Context : [{'role': 'user', 'content': 'full form of DL'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T09:39:04.374062829Z', 'message': {'role': 'assistant', 'content': 'The term "DL" can have multiple meanings depending on the context:\n\n1. **Deep Learning**: This refers to artificial neural networks with many layers used in machine learning and deep neural networks.\n\n2. **Data Lake**: A data store designed to hold large volumes of raw, unprocessed data from various sources for analysis. It is a type of big data repository.\n\n3. **Design Language**: In the context of user interface design or software development, it can refer to a style guide that defines how UI elements should look and behave.\n\n4. **Digital Library**: A collection of digital resources such as e-books, articles, images, etc., stored online for access via a computer network.\n\n5. **Data Loss**: In the context of data management, it refers to the loss or corruption of stored data.\n\n6. **Delhi (India)**: Sometimes "DL" might be used in reference to Delhi, the capital city of India.\n\nWithout more context about where you encountered this term, it\'s difficult to determine its specific meaning. If you have a particular use case in mind, please provide additional details so I can assist you better!'}, 'done': True, 'done_reason': 'stop', 'total_duration': 59436255948, 'load_duration': 207356070, 'prompt_eval_count': 33, 'prompt_eval_duration': 610946000, 'eval_count': 230, 'eval_duration': 58606702000}
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : Hello
+Current Context : [{'role': 'user', 'content': 'Hello'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T09:41:07.860305208Z', 'message': {'role': 'assistant', 'content': "Hello! How can I assist you today? Do you have any specific questions or topics you'd like to discuss?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 9827273699, 'load_duration': 195682989, 'prompt_eval_count': 30, 'prompt_eval_duration': 592797000, 'eval_count': 24, 'eval_duration': 9026168000}
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : hi my name is Gogul
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T16:49:23.784586169Z', 'message': {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 19787608736, 'load_duration': 6721850205, 'prompt_eval_count': 36, 'prompt_eval_duration': 2781392000, 'eval_count': 36, 'eval_duration': 10273768000}
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T16:59:34.563602819Z', 'message': {'role': 'assistant', 'content': 'Your name is Gogul.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 12743373559, 'load_duration': 6461603309, 'prompt_eval_count': 85, 'prompt_eval_duration': 4815929000, 'eval_count': 8, 'eval_duration': 1447351000}
+/api/chat/reply route called
+chat Id : 2 
+ Prompt : what is my name
+Current Context : [{'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:00:16.599792369Z', 'message': {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to information about your identity or personal details such as your name. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, 'done': True, 'done_reason': 'stop', 'total_duration': 21805083258, 'load_duration': 273072213, 'prompt_eval_count': 33, 'prompt_eval_duration': 763523000, 'eval_count': 66, 'eval_duration': 20759021000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:00:33.963430103Z', 'message': {'role': 'assistant', 'content': 'Your name is Gogul.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 4076454560, 'load_duration': 285657210, 'prompt_eval_count': 106, 'prompt_eval_duration': 1872065000, 'eval_count': 8, 'eval_duration': 1884287000}
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 2 
+ Prompt : my name is lugog
+New chat 2 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to information about your identity or personal details such as your name. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}]
+Current Context : [{'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to information about your identity or personal details such as your name. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'my name is lugog'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:05:00.841923374Z', 'message': {'role': 'assistant', 'content': 'Sure! You mentioned your name as "lugog." How may I assist you today?'}, 'done': True, 'done_reason': 'stop', 'total_duration': 7839079580, 'load_duration': 285528363, 'prompt_eval_count': 113, 'prompt_eval_duration': 1754444000, 'eval_count': 19, 'eval_duration': 5778626000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is the full for AI , make it short and neat
+New chat 1 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}]
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:05:19.825887675Z', 'message': {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 4265588321, 'load_duration': 265358072, 'prompt_eval_count': 135, 'prompt_eval_duration': 1890763000, 'eval_count': 7, 'eval_duration': 2086330000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}]
+/api/chat/reply route called
+chat Id : 2 
+ Prompt : what is a DOG 
+chat 2 reloaded
+Current Context : [{'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to information about your identity or personal details such as your name. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'my name is lugog'}, {'role': 'assistant', 'content': 'Sure! You mentioned your name as "lugog." How may I assist you today?'}, {'role': 'user', 'content': 'what is a DOG '}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:05:48.931025002Z', 'message': {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 21605080262, 'load_duration': 387329027, 'prompt_eval_count': 155, 'prompt_eval_duration': 1484817000, 'eval_count': 65, 'eval_duration': 19710822000}
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:06:32.311664639Z', 'message': {'role': 'assistant', 'content': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 52298960433, 'load_duration': 596011147, 'prompt_eval_count': 147, 'prompt_eval_duration': 2530584000, 'eval_count': 136, 'eval_duration': 40836175000}
+/api/chat/reply route called
+chat Id : 2 
+ Prompt : what is my name
+chat 2 reloaded
+Current Context : [{'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to information about your identity or personal details such as your name. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'my name is lugog'}, {'role': 'assistant', 'content': 'Sure! You mentioned your name as "lugog." How may I assist you today?'}, {'role': 'user', 'content': 'what is a DOG '}, {'role': 'assistant', 'content': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}, {'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:07:32.209191026Z', 'message': {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to your personal information or ability to identify names unless you tell me explicitly. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, 'done': True, 'done_reason': 'stop', 'total_duration': 25921304230, 'load_duration': 361172658, 'prompt_eval_count': 296, 'prompt_eval_duration': 2373645000, 'eval_count': 68, 'eval_duration': 23161723000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is first chat query given to you
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:07:57.953464861Z', 'message': {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, 'done': True, 'done_reason': 'stop', 'total_duration': 7032938428, 'load_duration': 275161302, 'prompt_eval_count': 237, 'prompt_eval_duration': 1536666000, 'eval_count': 16, 'eval_duration': 5187457000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : your reply for that question is 
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:08:37.853537113Z', 'message': {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, 'done': True, 'done_reason': 'stop', 'total_duration': 18256881649, 'load_duration': 276520238, 'prompt_eval_count': 269, 'prompt_eval_duration': 1550767000, 'eval_count': 50, 'eval_duration': 16404857000}
+/api/chat/reply route called
+chat Id : 2 
+ Prompt : what is first question i asked
+chat 2 reloaded
+Current Context : [{'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to information about your identity or personal details such as your name. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'my name is lugog'}, {'role': 'assistant', 'content': 'Sure! You mentioned your name as "lugog." How may I assist you today?'}, {'role': 'user', 'content': 'what is a DOG '}, {'role': 'assistant', 'content': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to your personal information or ability to identify names unless you tell me explicitly. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'what is first question i asked'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:09:32.897166667Z', 'message': {'role': 'assistant', 'content': "I'm unable to determine the exact first question you asked as I don't have access to your previous conversations or session history. Each conversation starts anew when you interact with me.\n\nIf you could provide more context about what we've discussed so far, or if you remember a specific question that started our conversation, I would be able to help you better. \n\nPlease let me know how we can proceed!"}, 'done': True, 'done_reason': 'stop', 'total_duration': 29265318956, 'load_duration': 342660583, 'prompt_eval_count': 379, 'prompt_eval_duration': 2302912000, 'eval_count': 81, 'eval_duration': 26577419000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}, {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, {'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:10:10.514772588Z', 'message': {'role': 'assistant', 'content': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 13362069481, 'load_duration': 320183308, 'prompt_eval_count': 332, 'prompt_eval_duration': 1734364000, 'eval_count': 40, 'eval_duration': 11268483000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : my name is GOGUL
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}, {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}, {'role': 'user', 'content': 'my name is GOGUL'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:12:10.908310615Z', 'message': {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, 'done': True, 'done_reason': 'stop', 'total_duration': 6674744422, 'load_duration': 353359416, 'prompt_eval_count': 387, 'prompt_eval_duration': 1902951000, 'eval_count': 13, 'eval_duration': 4380978000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'hi my name is Gogul'}, {'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}, {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}, {'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:12:22.286591624Z', 'message': {'role': 'assistant', 'content': 'Your name is GOGUL.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 5005792947, 'load_duration': 273907166, 'prompt_eval_count': 413, 'prompt_eval_duration': 1411511000, 'eval_count': 8, 'eval_duration': 3298395000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is the full form of AI
+chat 1 reloaded
+Current Context : [{'role': 'assistant', 'content': "Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?"}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}, {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}, {'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:12:49.394294464Z', 'message': {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 20449018464, 'load_duration': 284970868, 'prompt_eval_count': 425, 'prompt_eval_duration': 16833933000, 'eval_count': 10, 'eval_duration': 3286377000}
+Summary Updated
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+chat 1 reloaded
+Current Context : [{'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}, {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}, {'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}]
+Summary Text : user: hi my name is Gogul
+assistant: Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?
+user: what is my name
+assistant: Your name is Gogul.
+user: what is my name
+assistant: Your name is Gogul.
+user: what is the full for AI , make it short and neat
+assistant: AI stands for Artificial Intelligence.
+user: what is my name
+assistant: I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?
+
+summary : User Goals:
+- The user seeks clarification on their name and seems interested in future interactions to discuss specific topics or tasks.
+
+Active Projects:
+- No new active projects were identified. 
+
+Interests:
+- The conversation reveals a general interest in personal information, likely related to the user's curiosity about their own identity and possibly furthering an ongoing self-discovery project.
+
+Preferences:
+- There are no preferences for tools, frameworks, workflows, or communication styles evident from the interactions.
+
+Recurring Topics:
+- The user frequently asks what their name is, suggesting a need to clarify this basic personal detail in future interactions.
+
+Updated Memory Summary:
+The conversation indicates that Gogul seeks clarification on his own identity, focusing on understanding his name. Future interactions may revolve around further self-discovery topics or addressing this recurring query. No ongoing projects or specific interests were apparent from the interaction.
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:14:29.335021346Z', 'message': {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 93971056665, 'load_duration': 574986914, 'prompt_eval_count': 399, 'prompt_eval_duration': 14682115000, 'eval_count': 45, 'eval_duration': 13975395000}
+Summary Updated
+Summary Text : user: hi my name is Gogul
+assistant: Hello Gogul! It's nice to meet you. How can I assist you today? Are there any specific topics or tasks you'd like to discuss or work on?
+user: what is my name
+assistant: Your name is Gogul.
+user: what is my name
+assistant: Your name is Gogul.
+user: what is the full for AI , make it short and neat
+assistant: AI stands for Artificial Intelligence.
+user: what is my name
+assistant: I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?
+
+summary : User Goals:
+- The user seeks clarification on their name and seems interested in having personal information provided by the assistant.
+
+Active Projects:
+- No specific projects or ongoing tasks have been mentioned by the user.
+
+Interests:
+- The conversation does not reveal any specific interests, hobbies, or domains of interest for the user.
+
+Preferences:
+- The user prefers to have immediate answers about their name and seems to be seeking a personal connection with the assistant.
+
+Recurring Topics:
+- The user keeps repeating the same question "what is my name" without providing additional context or information.
+
+Updated Memory Summary:
+The conversation indicates that the user seeks clarification on their own name. They repeatedly ask for confirmation of their name, showing an interest in immediate feedback and a personal connection with the AI assistant. No long-term goals or active projects were mentioned, nor was there any discussion about specific interests or preferences related to technology or other domains.
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : hello
+New chat 1 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}, {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}, {'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}]
+Current Context : [{'role': 'assistant', 'content': 'Your name is Gogul.'}, {'role': 'user', 'content': 'what is the full for AI , make it short and neat'}, {'role': 'assistant', 'content': 'AI stands for Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?"}, {'role': 'user', 'content': 'what is first chat query given to you'}, {'role': 'assistant', 'content': 'The first chat query given to me was: "What is my name?"'}, {'role': 'user', 'content': 'your reply for that question is '}, {'role': 'assistant', 'content': 'My response to that question was: "I apologize, but as an AI, I don\'t have access to information about individual users like their names or personal details unless you\'ve specifically shared that information with me. How can I assist you further?"'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but without more context or your explicit permission, I don't have the ability to know your specific name. Could you please provide some additional information so I can assist you better?"}, {'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, {'role': 'user', 'content': 'hello'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:17:36.524951532Z', 'message': {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, 'done': True, 'done_reason': 'stop', 'total_duration': 21065835536, 'load_duration': 272652526, 'prompt_eval_count': 433, 'prompt_eval_duration': 17601705000, 'eval_count': 10, 'eval_duration': 3143834000}
+Summary Updated
+Summary Text : user: what is my name
+assistant: Your name is Gogul.
+user: what is the full for AI , make it short and neat
+assistant: AI stands for Artificial Intelligence.
+user: what is my name
+assistant: I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. If you'd like to know your own name, you can simply state it or provide me with the necessary information. How can I assist you further?
+user: what is first chat query given to you
+assistant: The first chat query given to me was: "What is my name?"
+user: your reply for that question is 
+assistant: My response to that question was: "I apologize, but as an AI, I don't have access to information about individual users like their names or personal details unless you've specifically shared that information with me. How can I assist you further?"
+
+summary : User Goals:
+- The user seeks to know their own name and may be inquiring multiple times due to a forgotten context.
+
+Active Projects:
+- None identified
+
+Interests:
+- N/A (No recurring topics or interests are mentioned)
+
+Preferences:
+- N/A (No specific tools, frameworks, or communication styles revealed)
+
+Recurring Topics:
+- Name inquiries
+
+Updated Memory Summary:
+The user frequently asks for their own name and appears to be searching through conversations or context. No active projects, preferences, or recurring topics other than name inquiries have been identified.
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : my name is gogul 
+New chat 1 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, {'role': 'user', 'content': 'hello'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}]
+Current Context : [{'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, {'role': 'user', 'content': 'hello'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': 'my name is gogul '}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:25:14.221770945Z', 'message': {'role': 'assistant', 'content': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 20956124926, 'load_duration': 6753499059, 'prompt_eval_count': 189, 'prompt_eval_duration': 7996870000, 'eval_count': 25, 'eval_duration': 6186728000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my aim
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, {'role': 'user', 'content': 'hello'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': 'my name is gogul '}, {'role': 'assistant', 'content': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}, {'role': 'user', 'content': 'what is my aim'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:26:15.528943397Z', 'message': {'role': 'assistant', 'content': 'It seems there might be a misunderstanding in your query. "Aim" typically refers to a specific goal or objective that one wants to achieve. However, it looks like you might have meant something else or used the wrong word. Could you please clarify what you\'re referring to? For example:\n\n- If you want to know about your aspirations (what you aim to achieve in life), we can discuss that.\n- If you\'re asking for a general definition of "aim," I\'ve provided it above.\n\nPlease let me know how I can assist you further.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 34312912122, 'load_duration': 328037241, 'prompt_eval_count': 227, 'prompt_eval_duration': 2255599000, 'eval_count': 113, 'eval_duration': 31697909000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, {'role': 'user', 'content': 'hello'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': 'my name is gogul '}, {'role': 'assistant', 'content': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}, {'role': 'user', 'content': 'what is my aim'}, {'role': 'assistant', 'content': 'It seems there might be a misunderstanding in your query. "Aim" typically refers to a specific goal or objective that one wants to achieve. However, it looks like you might have meant something else or used the wrong word. Could you please clarify what you\'re referring to? For example:\n\n- If you want to know about your aspirations (what you aim to achieve in life), we can discuss that.\n- If you\'re asking for a general definition of "aim," I\'ve provided it above.\n\nPlease let me know how I can assist you further.'}, {'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:26:28.598028232Z', 'message': {'role': 'assistant', 'content': 'Your name is GOGUL.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 4186851909, 'load_duration': 359444673, 'prompt_eval_count': 353, 'prompt_eval_duration': 2206873000, 'eval_count': 8, 'eval_duration': 1593654000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : geneate a poem for my name
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, {'role': 'user', 'content': 'hello'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': 'my name is gogul '}, {'role': 'assistant', 'content': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}, {'role': 'user', 'content': 'what is my aim'}, {'role': 'assistant', 'content': 'It seems there might be a misunderstanding in your query. "Aim" typically refers to a specific goal or objective that one wants to achieve. However, it looks like you might have meant something else or used the wrong word. Could you please clarify what you\'re referring to? For example:\n\n- If you want to know about your aspirations (what you aim to achieve in life), we can discuss that.\n- If you\'re asking for a general definition of "aim," I\'ve provided it above.\n\nPlease let me know how I can assist you further.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'geneate a poem for my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:27:38.702586198Z', 'message': {'role': 'assistant', 'content': "Certainly! Here's a poetic tribute to your name, GOGUL:\n\nIn the whispering breeze,\nA name untold, unbound,\nGogul, where does it lead?\nTo lands of lore and song.\n\nWhispers in the night,\nThrough shadows softly sung,\nGogul, how deep you are,\nIn tales that hold their crown.\n\nYour letters dance together,\nCrafted to create a new,\nIn every syllable,\nA mystery we pursue.\n\nBound by the stars above,\nWith secrets only found\nBy those who dare to seek,\nWhat Gogul truly is.\n\nMay your name inspire,\nAs it was crafted in time,\nGogul, forever shining,\nIn realms both known and sublime."}, 'done': True, 'done_reason': 'stop', 'total_duration': 48389738023, 'load_duration': 322362863, 'prompt_eval_count': 377, 'prompt_eval_duration': 2663370000, 'eval_count': 146, 'eval_duration': 45362348000}
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what my name describes find the meaning
+chat 1 reloaded
+Current Context : [{'role': 'user', 'content': 'my name is GOGUL'}, {'role': 'assistant', 'content': 'Hello GOGUL! How may I assist you today?'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'what is the full form of AI'}, {'role': 'assistant', 'content': 'The full form of AI is Artificial Intelligence.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?"}, {'role': 'user', 'content': 'hello'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': 'my name is gogul '}, {'role': 'assistant', 'content': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}, {'role': 'user', 'content': 'what is my aim'}, {'role': 'assistant', 'content': 'It seems there might be a misunderstanding in your query. "Aim" typically refers to a specific goal or objective that one wants to achieve. However, it looks like you might have meant something else or used the wrong word. Could you please clarify what you\'re referring to? For example:\n\n- If you want to know about your aspirations (what you aim to achieve in life), we can discuss that.\n- If you\'re asking for a general definition of "aim," I\'ve provided it above.\n\nPlease let me know how I can assist you further.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'geneate a poem for my name'}, {'role': 'assistant', 'content': "Certainly! Here's a poetic tribute to your name, GOGUL:\n\nIn the whispering breeze,\nA name untold, unbound,\nGogul, where does it lead?\nTo lands of lore and song.\n\nWhispers in the night,\nThrough shadows softly sung,\nGogul, how deep you are,\nIn tales that hold their crown.\n\nYour letters dance together,\nCrafted to create a new,\nIn every syllable,\nA mystery we pursue.\n\nBound by the stars above,\nWith secrets only found\nBy those who dare to seek,\nWhat Gogul truly is.\n\nMay your name inspire,\nAs it was crafted in time,\nGogul, forever shining,\nIn realms both known and sublime."}, {'role': 'user', 'content': 'what my name describes find the meaning'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:30:16.233742686Z', 'message': {'role': 'assistant', 'content': 'To better understand what your name "GOGUL" might describe and its potential meanings, let\'s break it down:\n\n### Breaking Down "GOGUL":\n- **G**: This can have several connotations depending on how it is used.\n- **O**: A common letter with various interpretations in names.\n- **G**: Similar to the first letter.\n- **U**: Another versatile letter often associated with positivity and growth.\n- **L**: Often related to light, life, or luck.\n\n### Potential Meanings:\n1. **G** - Might symbolize strength, power, or leadership. It can also represent a strong character trait or a dominant personality.\n2. **O** - Can signify openness, honesty, or adaptability. It might suggest someone who is easy to communicate with and flexible in their approach.\n3. **G** - Similar to the first letter, it could reinforce themes of strength or power.\n4. **U** - Often associated with positivity and luck. It can indicate a person who has an optimistic outlook on life and believes in good fortune.\n5. **L** - Might represent lightness, clarity, or illumination. It could suggest someone who is insightful, bright, or straightforward.\n\n### Overall Interpretation:\nCombining these interpretations, "GOGUL" might describe someone who embodies strength, openness, positivity, and a clear, optimistic outlook with a powerful and dominant personality trait.\n\n### Further Considerations:\n- **Historical Context**: The name\'s origin might provide additional layers of meaning.\n- **Cultural Significance**: Depending on the culture or region where you were named, certain letters might have specific connotations not listed here.\n\nIf you have any specific cultural or linguistic context about your name "GOGUL," please let me know!'}, 'done': True, 'done_reason': 'stop', 'total_duration': 132472727114, 'load_duration': 274078458, 'prompt_eval_count': 539, 'prompt_eval_duration': 2065420000, 'eval_count': 361, 'eval_duration': 130094586000}
+Summary Updated
+Summary Text : user: my name is GOGUL
+assistant: Hello GOGUL! How may I assist you today?
+user: what is my name
+assistant: Your name is GOGUL.
+user: what is the full form of AI
+assistant: The full form of AI is Artificial Intelligence.
+user: what is my name
+assistant: I'm sorry, but as an AI, I don't have access to your personal information unless you've shared it with me directly. Could you please provide more context or let me know how I can assist you better?
+user: hello
+assistant: Hello! How can I assist you today?
+
+summary : User Goals:
+- GOGUL seeks to understand their name and is possibly looking for assistance in managing personal information.
+
+Active Projects:
+- No specific ongoing projects or tasks mentioned by the user.
+
+Interests:
+- No clear interests are identified, as the conversation focuses on basic identity questions without discussing topics of hobbies or domains.
+
+Preferences:
+- Preferences for communication styles have not been indicated; however, there is a preference for direct and concise responses.
+
+Recurring Topics:
+- Name inquiry (repeatedly asked multiple times).
+
+Updated Memory Summary:
+GOGUL seeks clarification about their name in the conversation and may be looking for assistance with managing personal information. No specific ongoing projects or clear interests have been identified, though preferences seem to lean towards straightforward and direct communication styles.
+Backend Logs : 2026-06-21
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+Backend Logs : 2026-06-21
+/api/chat/reply route called
+chat Id : 1 
+ Prompt : what is my name
+New chat 1 loaded 
+ Summary : User Goals:
+- GOGUL seeks to understand their name and is possibly looking for assistance in managing personal information.
+
+Active Projects:
+- No specific ongoing projects or tasks mentioned by the user.
+
+Interests:
+- No clear interests are identified, as the conversation focuses on basic identity questions without discussing topics of hobbies or domains.
+
+Preferences:
+- Preferences for communication styles have not been indicated; however, there is a preference for direct and concise responses.
+
+Recurring Topics:
+- Name inquiry (repeatedly asked multiple times).
+
+Updated Memory Summary:
+GOGUL seeks clarification about their name in the conversation and may be looking for assistance with managing personal information. No specific ongoing projects or clear interests have been identified, though preferences seem to lean towards straightforward and direct communication styles. 
+ messages : [{'role': 'user', 'content': 'my name is gogul '}, {'role': 'assistant', 'content': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}, {'role': 'user', 'content': 'what is my aim'}, {'role': 'assistant', 'content': 'It seems there might be a misunderstanding in your query. "Aim" typically refers to a specific goal or objective that one wants to achieve. However, it looks like you might have meant something else or used the wrong word. Could you please clarify what you\'re referring to? For example:\n\n- If you want to know about your aspirations (what you aim to achieve in life), we can discuss that.\n- If you\'re asking for a general definition of "aim," I\'ve provided it above.\n\nPlease let me know how I can assist you further.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'geneate a poem for my name'}, {'role': 'assistant', 'content': "Certainly! Here's a poetic tribute to your name, GOGUL:\n\nIn the whispering breeze,\nA name untold, unbound,\nGogul, where does it lead?\nTo lands of lore and song.\n\nWhispers in the night,\nThrough shadows softly sung,\nGogul, how deep you are,\nIn tales that hold their crown.\n\nYour letters dance together,\nCrafted to create a new,\nIn every syllable,\nA mystery we pursue.\n\nBound by the stars above,\nWith secrets only found\nBy those who dare to seek,\nWhat Gogul truly is.\n\nMay your name inspire,\nAs it was crafted in time,\nGogul, forever shining,\nIn realms both known and sublime."}, {'role': 'user', 'content': 'what my name describes find the meaning'}, {'role': 'assistant', 'content': 'To better understand what your name "GOGUL" might describe and its potential meanings, let\'s break it down:\n\n### Breaking Down "GOGUL":\n- **G**: This can have several connotations depending on how it is used.\n- **O**: A common letter with various interpretations in names.\n- **G**: Similar to the first letter.\n- **U**: Another versatile letter often associated with positivity and growth.\n- **L**: Often related to light, life, or luck.\n\n### Potential Meanings:\n1. **G** - Might symbolize strength, power, or leadership. It can also represent a strong character trait or a dominant personality.\n2. **O** - Can signify openness, honesty, or adaptability. It might suggest someone who is easy to communicate with and flexible in their approach.\n3. **G** - Similar to the first letter, it could reinforce themes of strength or power.\n4. **U** - Often associated with positivity and luck. It can indicate a person who has an optimistic outlook on life and believes in good fortune.\n5. **L** - Might represent lightness, clarity, or illumination. It could suggest someone who is insightful, bright, or straightforward.\n\n### Overall Interpretation:\nCombining these interpretations, "GOGUL" might describe someone who embodies strength, openness, positivity, and a clear, optimistic outlook with a powerful and dominant personality trait.\n\n### Further Considerations:\n- **Historical Context**: The name\'s origin might provide additional layers of meaning.\n- **Cultural Significance**: Depending on the culture or region where you were named, certain letters might have specific connotations not listed here.\n\nIf you have any specific cultural or linguistic context about your name "GOGUL," please let me know!'}]
+Current Context : [{'role': 'system', 'content': 'Conversation Summary :User Goals:\n- GOGUL seeks to understand their name and is possibly looking for assistance in managing personal information.\n\nActive Projects:\n- No specific ongoing projects or tasks mentioned by the user.\n\nInterests:\n- No clear interests are identified, as the conversation focuses on basic identity questions without discussing topics of hobbies or domains.\n\nPreferences:\n- Preferences for communication styles have not been indicated; however, there is a preference for direct and concise responses.\n\nRecurring Topics:\n- Name inquiry (repeatedly asked multiple times).\n\nUpdated Memory Summary:\nGOGUL seeks clarification about their name in the conversation and may be looking for assistance with managing personal information. No specific ongoing projects or clear interests have been identified, though preferences seem to lean towards straightforward and direct communication styles.'}, {'role': 'user', 'content': 'my name is gogul '}, {'role': 'assistant', 'content': "Hello GOGUL! It's nice to meet you. How may I assist you with your queries or tasks today?"}, {'role': 'user', 'content': 'what is my aim'}, {'role': 'assistant', 'content': 'It seems there might be a misunderstanding in your query. "Aim" typically refers to a specific goal or objective that one wants to achieve. However, it looks like you might have meant something else or used the wrong word. Could you please clarify what you\'re referring to? For example:\n\n- If you want to know about your aspirations (what you aim to achieve in life), we can discuss that.\n- If you\'re asking for a general definition of "aim," I\'ve provided it above.\n\nPlease let me know how I can assist you further.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': 'Your name is GOGUL.'}, {'role': 'user', 'content': 'geneate a poem for my name'}, {'role': 'assistant', 'content': "Certainly! Here's a poetic tribute to your name, GOGUL:\n\nIn the whispering breeze,\nA name untold, unbound,\nGogul, where does it lead?\nTo lands of lore and song.\n\nWhispers in the night,\nThrough shadows softly sung,\nGogul, how deep you are,\nIn tales that hold their crown.\n\nYour letters dance together,\nCrafted to create a new,\nIn every syllable,\nA mystery we pursue.\n\nBound by the stars above,\nWith secrets only found\nBy those who dare to seek,\nWhat Gogul truly is.\n\nMay your name inspire,\nAs it was crafted in time,\nGogul, forever shining,\nIn realms both known and sublime."}, {'role': 'user', 'content': 'what my name describes find the meaning'}, {'role': 'assistant', 'content': 'To better understand what your name "GOGUL" might describe and its potential meanings, let\'s break it down:\n\n### Breaking Down "GOGUL":\n- **G**: This can have several connotations depending on how it is used.\n- **O**: A common letter with various interpretations in names.\n- **G**: Similar to the first letter.\n- **U**: Another versatile letter often associated with positivity and growth.\n- **L**: Often related to light, life, or luck.\n\n### Potential Meanings:\n1. **G** - Might symbolize strength, power, or leadership. It can also represent a strong character trait or a dominant personality.\n2. **O** - Can signify openness, honesty, or adaptability. It might suggest someone who is easy to communicate with and flexible in their approach.\n3. **G** - Similar to the first letter, it could reinforce themes of strength or power.\n4. **U** - Often associated with positivity and luck. It can indicate a person who has an optimistic outlook on life and believes in good fortune.\n5. **L** - Might represent lightness, clarity, or illumination. It could suggest someone who is insightful, bright, or straightforward.\n\n### Overall Interpretation:\nCombining these interpretations, "GOGUL" might describe someone who embodies strength, openness, positivity, and a clear, optimistic outlook with a powerful and dominant personality trait.\n\n### Further Considerations:\n- **Historical Context**: The name\'s origin might provide additional layers of meaning.\n- **Cultural Significance**: Depending on the culture or region where you were named, certain letters might have specific connotations not listed here.\n\nIf you have any specific cultural or linguistic context about your name "GOGUL," please let me know!'}, {'role': 'user', 'content': 'what is my name'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-21T17:34:05.39978536Z', 'message': {'role': 'assistant', 'content': 'Your name is GOGUL.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 39390729562, 'load_duration': 338958166, 'prompt_eval_count': 899, 'prompt_eval_duration': 36630371000, 'eval_count': 8, 'eval_duration': 2360025000}

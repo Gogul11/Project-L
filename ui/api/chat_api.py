@@ -4,22 +4,22 @@ from logger import write_log
 
 api = "http://localhost:8000"
 
-async def chat_api_call(input : str, chat_id : int):
-    write_log(0, "Chat API Called " + input + " Chat Id " + chat_id)
+async def chat_api_call(prompt : str, chat_id : int):
+    write_log(0, f"Chat API Called {prompt}  Chat Id : {chat_id}")
     try:
         async with httpx.AsyncClient(timeout=None) as client:
             response = await client.post(
                 f'{api}/api/chat/reply',
                 json={
-                    "query" : input,
+                    "query" : prompt,
                     "chat_id" : chat_id
                 }
             )
 
-            write_log(0, "Response " + response.json())
+            write_log(0, f"Response {response.json()}")
             return response.json()
     except Exception as e:
-        write_log(0, "Error at chat_api_call : \n" + e)
+        write_log(0, f"Error at chat_api_call : \n {e}")
         return None
     
 async def get_all_chat():
@@ -29,7 +29,7 @@ async def get_all_chat():
 
             return res.json()["chats"]
     except Exception as e:
-        write_log(0, "Error at get_all_chat : \n" + e)
+        write_log(0, f"Error at chat_api_call : \n {e}")
         return None
     
 async def create_new_chat():
@@ -39,7 +39,7 @@ async def create_new_chat():
 
             return res.json()
     except Exception as e:
-        write_log(0, "Error at create_new_chat : \n" + e)
+        write_log(0, f"Error at chat_api_call : \n {e}")
         return None
     
 async def get_chat_message(chat_id):
@@ -49,5 +49,5 @@ async def get_chat_message(chat_id):
             return res.json()
     
     except Exception as e:
-        write_log(0, "Error at get_chat_message : \n" + e)
+        write_log(0, f"Error at chat_api_call : \n {e}")
         return None

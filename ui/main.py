@@ -2,7 +2,7 @@ import streamlit as st
 import asyncio
 from datetime import date
 
-from pages.chatbot import chatbot 
+from views.chatbot import chatbot 
 from api.chat_api import get_all_chat, create_new_chat
 from logger import write_log
 

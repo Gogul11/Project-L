@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS chats(
 cursor.execute("""
 CREATE TABLE IF NOT EXISTS messages(
     message_id INTEGER PRIMARY KEY AUTOINCREMENT,
-    message TEXT,
+    content TEXT,
     chat_id INTEGER,
     role TEXT,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP               
