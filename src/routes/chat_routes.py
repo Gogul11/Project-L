@@ -2,7 +2,7 @@ from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse
 
 from ..controllers.model_controller import modelController
-from ..services.log_service import write_log
+from ..log_service import write_log
 from ..controllers.chat_controller import *
 
 chat_router = APIRouter()
@@ -14,7 +14,7 @@ async def chat(request : Request):
     body = await request.json()
     query = body.get("query")
     chat_id = body.get("chat_id")
-    print(chat_id)
+
     response = await modelController(query, chat_id)
 
     return JSONResponse(

@@ -2,7 +2,7 @@ import asyncio
 
 from .model_service import model_service
 from .summarize_service import summary_service
-from .log_service import write_log
+from ..log_service import write_log
 from ..repository.chat_repository import Chat_repository
 
 repo = Chat_repository()

@@ -19,7 +19,6 @@ async def chatbot():
                      "content" : msg[1]
                 } for msg in res["message"]
             ]
-            print(res["message"])
 
     for msg in st.session_state.messages:
         with st.chat_message(msg["role"]):

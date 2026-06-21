@@ -5,7 +5,7 @@ import asyncio
 
 from ..services.memory_service import chat_memory_service
 from ..services.model_service import model_service
-from ..services.log_service import write_log
+from ..log_service import write_log
 
 load_dotenv()
 OLLAMA_URL = os.getenv("OLLAMA_URL")
@@ -22,7 +22,7 @@ async def modelController(prompt : str, chat_id : int):
     #         "stream" : False
     #     }
     # )
-    write_log(1, f"Prompt : {prompt}")
+    write_log(1, f"chat Id : {chat_id} \n Prompt : {prompt}")
 
     conv_obj.add_user_message(prompt, chat_id)
     # conv_obj.update_summary_if_needed()

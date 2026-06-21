@@ -1,5 +1,5 @@
 from .model_service import model_service
-from .log_service import write_log
+from ..log_service import write_log
 
 class summary_service:
     

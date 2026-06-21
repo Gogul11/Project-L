@@ -1,10 +1,14 @@
 import streamlit as st
 import asyncio
+from datetime import date
 
 from pages.chatbot import chatbot 
 from api.chat_api import get_all_chat, create_new_chat
+from logger import write_log
 
 st.set_page_config(page_title='Project L', layout="wide")
+write_log(0, f"Frontend Logs : {date.today()}")
+
 
 if "page" not in st.session_state:
     st.session_state.page = "Home"

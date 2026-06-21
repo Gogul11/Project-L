@@ -1,40 +1,53 @@
 import httpx
+
+from logger import write_log
+
 api = "http://localhost:8000"
 
 async def chat_api_call(input : str, chat_id : int):
-    print(input, chat_id)
-    async with httpx.AsyncClient(timeout=None) as client:
-        response = await client.post(
-            f'{api}/api/chat/reply',
-            json={
-                "query" : input,
-                "chat_id" : chat_id
-            }
-        )
+    write_log(0, "Chat API Called " + input + " Chat Id " + chat_id)
+    try:
+        async with httpx.AsyncClient(timeout=None) as client:
+            response = await client.post(
+                f'{api}/api/chat/reply',
+                json={
+                    "query" : input,
+                    "chat_id" : chat_id
+                }
+            )
 
-        print(response)
-
-        return response.json()
-
+            write_log(0, "Response " + response.json())
+            return response.json()
+    except Exception as e:
+        write_log(0, "Error at chat_api_call : \n" + e)
+        return None
+    
 async def get_all_chat():
-    async with httpx.AsyncClient(timeout=None) as client:
-        res = await client.get(f"{api}/api/chat/get_all_chats")
+    try:
+        async with httpx.AsyncClient(timeout=None) as client:
+            res = await client.get(f"{api}/api/chat/get_all_chats")
 
-        return res.json()["chats"]
-
+            return res.json()["chats"]
+    except Exception as e:
+        write_log(0, "Error at get_all_chat : \n" + e)
+        return None
+    
 async def create_new_chat():
-    async with httpx.AsyncClient(timeout=None) as cli:
-        res = await cli.post(f"{api}/api/chat/create_chat")
+    try:
+        async with httpx.AsyncClient(timeout=None) as cli:
+            res = await cli.post(f"{api}/api/chat/create_chat")
 
-        return res.json()
-
+            return res.json()
+    except Exception as e:
+        write_log(0, "Error at create_new_chat : \n" + e)
+        return None
+    
 async def get_chat_message(chat_id):
     try:
         async with httpx.AsyncClient(timeout=None) as cli:
             res = await cli.get(f"{api}/api/chat/get_chat_message/{chat_id}")
-            print(res.json())
             return res.json()
     
     except Exception as e:
-        print("Error ", e)
+        write_log(0, "Error at get_chat_message : \n" + e)
         return None

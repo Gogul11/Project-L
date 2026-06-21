@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from datetime import date
 
 from .routes.index import index
-from .services.log_service import write_log
+from .log_service import write_log
 
 load_dotenv()
 
