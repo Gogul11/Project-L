@@ -1,6 +1,7 @@
 import streamlit as st
 import asyncio
 from datetime import date
+from streamlit_mic_recorder import mic_recorder
 
 from views.chatbot import chatbot 
 from api.chat_api import get_all_chat, create_new_chat
@@ -36,3 +37,12 @@ if st.session_state.page == "chatbot":
     asyncio.run(chatbot())
 else:
     st.write("Home Page")
+
+    audio = mic_recorder(
+        start_prompt="🎤 Start Recording",
+        stop_prompt="⏹️ Stop Recording",
+        key="recorder"
+    )
+
+    if audio:
+        st.audio(audio["bytes"])

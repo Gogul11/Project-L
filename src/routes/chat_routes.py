@@ -1,9 +1,10 @@
-from fastapi import APIRouter, Request
+from fastapi import APIRouter, Request, UploadFile, File, Form
 from fastapi.responses import JSONResponse
 
 from ..controllers.model_controller import modelController
 from ..log_service import write_log
 from ..controllers.chat_controller import *
+from ..services.speech_service import speech_to_text
 
 chat_router = APIRouter()
 
@@ -22,6 +23,27 @@ async def chat(request : Request):
         content={
             "status" : True,
             "message" : response
+        }
+    )
+
+@chat_router.post("/audio-reply")
+async def audio(
+    file : UploadFile = File(...),
+    chat_id : int = Form(...)
+):
+    write_log(1, "/api/chat/audio-reply route called")
+    audio_bytes = await file.read()
+
+    query = await speech_to_text(audio_bytes)
+
+    response = await modelController(query, chat_id)
+
+    return JSONResponse(
+        status_code=200,
+        content={
+            "status" : True,
+            "message" : response,
+            "query" : query
         }
     )
 

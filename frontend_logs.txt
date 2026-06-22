@@ -223,3 +223,152 @@ Frontend Logs : 2026-06-21
 Frontend Logs : 2026-06-21
 Chat API Called what is my name  Chat Id : 1
 Response {'status': True, 'message': 'Your name is GOGUL.'}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is GOGUL.'}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Chat API Called what is my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is GOGUL.'}
+Frontend Logs : 2026-06-22
+Chat API Called hi  Chat Id : 1
+Response {'status': True, 'message': 'Hello! How can I assist you today with your name "GOGUL"?'}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Chat API Called Hello   Chat Id : 1
+Response {'status': True, 'message': 'Hello! How can I assist you regarding your name "GOGUL"?'}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Chat API Called what is the full form of AI  Chat Id : 1
+Response {'status': True, 'message': 'AI stands for Artificial Intelligence. It refers to the simulation of human intelligence in machines that are programmed to think like humans and perform tasks that require human-level understanding and reasoning.'}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Chat API Called Tell my name  Chat Id : 1
+Response {'status': True, 'message': 'Your name is GOGUL.'}
+Frontend Logs : 2026-06-22
+Chat API Called can you tell my name in tamil  Chat Id : 1
+Response {'status': True, 'message': 'Sure! Your name "GOGUL" in Tamil would be கோகுல் (pronounced as kōkul).'}
+Frontend Logs : 2026-06-22
+Chat API Called tell me about the facts about black hole  Chat Id : 1
+Response {'status': True, 'message': "Black holes are incredibly dense objects with such strong gravitational pull that nothing, not even light, can escape from them once they enter. Here are some key facts about black holes:\n\n1. **Definition**: A black hole is created when a massive star collapses in on itself and there isn't enough matter to resist the force of gravity, leading to a singularity where mass is concentrated at a point with infinite density.\n\n2. **Formation**: They can also form from supermassive stars that collapse, or through mergers of multiple black holes.\n\n3. **Horizon**: The boundary around a black hole, known as the event horizon, is the point of no return. Once an object crosses this boundary, it cannot escape the gravitational pull.\n\n4. **Einstein's Theory**: Einstein’s theory of general relativity predicts the existence of black holes and describes their properties, such as how they bend spacetime around them.\n\n5. **Accretion Disk**: Around a black hole, there is often an accretion disk—a swirling disc of material that gets heated to extremely high temperatures by friction due to its rapid rotation, causing it to emit light at various wavelengths including X-rays and radio waves.\n\n6. **Singularity**: Inside the event horizon lies a singularity, where our current understanding of physics breaks down and even time itself seems to stop or become infinite.\n\n7. **Mergers and Jets**: Black holes can merge with other black holes or with stars, creating powerful gravitational waves that ripple through space-time. Additionally, some black holes emit jets of material at near the speed of light.\n\n8. **Observation**: While direct observation of a black hole is challenging due to their nature, we have indirect evidence from observing objects around them and changes in brightness from accretion disks.\n\n9. **Relevance**: Studying black holes helps us understand more about general relativity, quantum mechanics, and the fundamental laws of physics at extreme conditions.\n\n10. **Cosmic Role**: They play a crucial role in galaxy evolution by influencing star formation and shaping the distribution of matter within galaxies.\n\nIf you have any specific questions or need further details on these points, feel free to ask!"}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Audio API Called Chat Id : 2
+Error at chat_api_call : 
+ Request URL is missing an 'http://' or 'https://' protocol.
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Chat API Called Hi  Chat Id : 2
+Response {'status': True, 'message': 'Hello! How can I assist you today?'}
+Frontend Logs : 2026-06-22
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Audio API Called Chat Id : 2
+Error at chat_api_call : 
+ Request URL is missing an 'http://' or 'https://' protocol.
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Audio API Called Chat Id : 1
+Error at chat_api_call : 
+ Request URL is missing an 'http://' or 'https://' protocol.
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Audio API Called Chat Id : 1
+Response {'status': False, 'message': "cannot access local variable 'text' where it is not associated with a value"}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Audio API Called Chat Id : 1
+Response {'status': True, 'message': 'You mentioned your name as GOGUL earlier. Is there anything else you would like to know about it or do you have another question?', 'query': ' What is my name?'}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Audio API Called Chat Id : 1
+Response {'status': True, 'message': "The primary function of Artificial Intelligence (AI) involves enabling machines and software systems to perform tasks that typically require human intelligence, such as:\n\n1. **Decision Making**: AI can analyze large datasets and help make decisions based on patterns or insights identified.\n2. **Predictive Analytics**: It can predict future outcomes by analyzing historical data and identifying trends or anomalies.\n3. **Natural Language Processing (NLP)**: AI systems can understand, interpret, and generate human language, enabling better communication between humans and machines.\n4. **Computer Vision**: AI enables computers to analyze images and videos to identify objects, faces, and other features.\n5. **Robotics**: AI is used in robotics to enable robots to perceive their environment, make decisions based on sensory input, and execute tasks autonomously or with minimal human intervention.\n6. **Recommendation Systems**: AI helps in suggesting products, content, or services that are likely to be of interest to individuals based on data analysis.\n7. **Healthcare**: AI is used for medical diagnosis, drug discovery, patient monitoring, and personalized treatment plans.\n8. **Finance**: AI aids in risk assessment, fraud detection, trading strategies, and customer service automation.\n9. **Marketing**: AI helps in targeting advertisements, analyzing consumer behavior, and personalizing marketing campaigns.\n10. **Education**: AI is used to adapt learning experiences to individual students' needs and provide intelligent tutoring systems.\n\nAI can be applied across various industries and sectors to automate processes, improve efficiency, enhance decision-making, and uncover hidden patterns or insights from data.", 'query': ' What is the function of AI?'}
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
