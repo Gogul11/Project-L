@@ -1151,3 +1151,189 @@ Backend Logs : 2026-06-22
 Backend Logs : 2026-06-22
 Backend Logs : 2026-06-22
 Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+/api/chat/audio-reply route called
+chat Id : 2 
+ Prompt :  Turn that off.
+New chat 2 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': 'my name is lugog'}, {'role': 'assistant', 'content': 'Sure! You mentioned your name as "lugog." How may I assist you today?'}, {'role': 'user', 'content': 'what is a DOG '}, {'role': 'assistant', 'content': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to your personal information or ability to identify names unless you tell me explicitly. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'what is first question i asked'}, {'role': 'assistant', 'content': "I'm unable to determine the exact first question you asked as I don't have access to your previous conversations or session history. Each conversation starts anew when you interact with me.\n\nIf you could provide more context about what we've discussed so far, or if you remember a specific question that started our conversation, I would be able to help you better. \n\nPlease let me know how we can proceed!"}, {'role': 'user', 'content': 'Hi'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}]
+Current Context : [{'role': 'user', 'content': 'my name is lugog'}, {'role': 'assistant', 'content': 'Sure! You mentioned your name as "lugog." How may I assist you today?'}, {'role': 'user', 'content': 'what is a DOG '}, {'role': 'assistant', 'content': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to your personal information or ability to identify names unless you tell me explicitly. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'what is first question i asked'}, {'role': 'assistant', 'content': "I'm unable to determine the exact first question you asked as I don't have access to your previous conversations or session history. Each conversation starts anew when you interact with me.\n\nIf you could provide more context about what we've discussed so far, or if you remember a specific question that started our conversation, I would be able to help you better. \n\nPlease let me know how we can proceed!"}, {'role': 'user', 'content': 'Hi'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': ' Turn that off.'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-22T14:48:06.646407394Z', 'message': {'role': 'assistant', 'content': "I'm not sure what you're asking me to turn off. Could you please provide more context or specify which system or feature you would like to deactivate? For example, if this is through a specific application or software, could you tell me the name of it?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 40412576561, 'load_duration': 7400738029, 'prompt_eval_count': 414, 'prompt_eval_duration': 14535932000, 'eval_count': 54, 'eval_duration': 18300734000}
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+/api/chat/audio-reply route called
+chat Id : 3 
+ Prompt :  Or this way I'll turn it on.
+New chat 3 loaded 
+ Summary :  
+ messages : []
+Current Context : [{'role': 'user', 'content': " Or this way I'll turn it on."}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-22T14:58:31.00749297Z', 'message': {'role': 'assistant', 'content': "It seems like you're providing instructions or directions, but the sentence is incomplete. Could you please provide more context or detail so that I can assist you better? Are you trying to describe how to turn something on, such as a device, appliance, or system?"}, 'done': True, 'done_reason': 'stop', 'total_duration': 23278344420, 'load_duration': 5587150717, 'prompt_eval_count': 38, 'prompt_eval_duration': 2658390000, 'eval_count': 54, 'eval_duration': 15025800000}
+/api/chat/audio-reply route called
+chat Id : 4 
+ Prompt :  What is the full form of artificial intelligence?
+New chat 4 loaded 
+ Summary :  
+ messages : []
+Current Context : [{'role': 'user', 'content': ' What is the full form of artificial intelligence?'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-22T15:00:03.022954227Z', 'message': {'role': 'assistant', 'content': 'The full form of "artificial intelligence" (AI) does not exist as it\'s a self-contained term. However, it can be broken down as follows:\n\n- **Artificial**: Refers to anything created by humans.\n- **Intelligence**: Refers to the ability to perceive and understand one’s environment and act in a way that maximizes the chances of achieving desired goals.\n\nSo, AI is defined as the simulated or imitation of human intelligence processes by machines, particularly computer systems. These processes include learning (the acquisition of information and rules for using the information), reasoning (using the rules of inference), and self-correction.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 41536015051, 'load_duration': 205241240, 'prompt_eval_count': 38, 'prompt_eval_duration': 1038144000, 'eval_count': 129, 'eval_duration': 40285442000}
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+/api/chat/reply route called
+chat Id : 2 
+ Prompt : Hello
+New chat 2 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': 'what is a DOG '}, {'role': 'assistant', 'content': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to your personal information or ability to identify names unless you tell me explicitly. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'what is first question i asked'}, {'role': 'assistant', 'content': "I'm unable to determine the exact first question you asked as I don't have access to your previous conversations or session history. Each conversation starts anew when you interact with me.\n\nIf you could provide more context about what we've discussed so far, or if you remember a specific question that started our conversation, I would be able to help you better. \n\nPlease let me know how we can proceed!"}, {'role': 'user', 'content': 'Hi'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': ' Turn that off.'}, {'role': 'assistant', 'content': "I'm not sure what you're asking me to turn off. Could you please provide more context or specify which system or feature you would like to deactivate? For example, if this is through a specific application or software, could you tell me the name of it?"}]
+Current Context : [{'role': 'user', 'content': 'what is a DOG '}, {'role': 'assistant', 'content': 'A DOG can have multiple meanings depending on the context:\n\n1. **Dog (noun)**: A domesticated canine, commonly used as a pet or working companion.\n2. **Dogs (plural noun)**: Multiple dogs together.\n3. **Do G** (abbreviation): Sometimes used in informal writing or typing to mean "do get" or "do go."\n4. **Dogma**: In some contexts, it can refer to an unverified opinion or a principle that is not subject to rational discussion.\n\nIf you have a specific context in mind where you encountered the term "DOG," please provide more information so I can give a clearer and more relevant explanation.'}, {'role': 'user', 'content': 'what is my name'}, {'role': 'assistant', 'content': "I'm sorry, but as an AI language model, I don't have access to your personal information or ability to identify names unless you tell me explicitly. If you'd like to use your own name in our conversation, please feel free to share it with me. Otherwise, we can continue a general discussion without mentioning any specific names."}, {'role': 'user', 'content': 'what is first question i asked'}, {'role': 'assistant', 'content': "I'm unable to determine the exact first question you asked as I don't have access to your previous conversations or session history. Each conversation starts anew when you interact with me.\n\nIf you could provide more context about what we've discussed so far, or if you remember a specific question that started our conversation, I would be able to help you better. \n\nPlease let me know how we can proceed!"}, {'role': 'user', 'content': 'Hi'}, {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, {'role': 'user', 'content': ' Turn that off.'}, {'role': 'assistant', 'content': "I'm not sure what you're asking me to turn off. Could you please provide more context or specify which system or feature you would like to deactivate? For example, if this is through a specific application or software, could you tell me the name of it?"}, {'role': 'user', 'content': 'Hello'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-22T15:14:22.209171667Z', 'message': {'role': 'assistant', 'content': 'Hello! How can I assist you today?'}, 'done': True, 'done_reason': 'stop', 'total_duration': 28382251697, 'load_duration': 5581447037, 'prompt_eval_count': 445, 'prompt_eval_duration': 15519877000, 'eval_count': 10, 'eval_duration': 7246542000}
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+/api/chat/audio-reply route called
+chat Id : 4 
+ Prompt :  How does dog bark?
+New chat 4 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': ' What is the full form of artificial intelligence?'}, {'role': 'assistant', 'content': 'The full form of "artificial intelligence" (AI) does not exist as it\'s a self-contained term. However, it can be broken down as follows:\n\n- **Artificial**: Refers to anything created by humans.\n- **Intelligence**: Refers to the ability to perceive and understand one’s environment and act in a way that maximizes the chances of achieving desired goals.\n\nSo, AI is defined as the simulated or imitation of human intelligence processes by machines, particularly computer systems. These processes include learning (the acquisition of information and rules for using the information), reasoning (using the rules of inference), and self-correction.'}]
+Current Context : [{'role': 'user', 'content': ' What is the full form of artificial intelligence?'}, {'role': 'assistant', 'content': 'The full form of "artificial intelligence" (AI) does not exist as it\'s a self-contained term. However, it can be broken down as follows:\n\n- **Artificial**: Refers to anything created by humans.\n- **Intelligence**: Refers to the ability to perceive and understand one’s environment and act in a way that maximizes the chances of achieving desired goals.\n\nSo, AI is defined as the simulated or imitation of human intelligence processes by machines, particularly computer systems. These processes include learning (the acquisition of information and rules for using the information), reasoning (using the rules of inference), and self-correction.'}, {'role': 'user', 'content': ' How does dog bark?'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-22T15:32:44.104990169Z', 'message': {'role': 'assistant', 'content': 'The way a dog barks can vary depending on several factors such as its breed, individual personality, and context. Dogs typically use their vocal cords to produce sounds that range from soft whimpers to loud barks. Here are some common types of barks:\n\n1. **Soft Whimper**: Often used when the dog feels scared or uncertain.\n2. **Medium Bark**: Commonly used for attention-seeking or when excited about something.\n3. **High-Pitched Yip**: Used when a dog is feeling anxious, surprised, or wanting to communicate with another animal.\n4. **Bark and Growl**: Can indicate aggression but often accompanied by other body language such as standing tall with ears forward.\n\nAdditionally, the context of the situation (e.g., greeting someone, being left alone, seeing something interesting) can also affect how a dog barks.\n\nEach breed has its own typical bark characteristics. For example:\n\n- **Labrador Retriever**: Known for their distinctive "wah wah" sound.\n- **German Shepherd**: Often produces a loud and commanding bark.\n- **Beagle**: Their bark is often described as a soft, gentle, and somewhat musical barking.\n\nUnderstanding the context and body language of your dog can help you interpret their vocalizations more accurately.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 120598420261, 'load_duration': 6682314724, 'prompt_eval_count': 181, 'prompt_eval_duration': 7388682000, 'eval_count': 260, 'eval_duration': 106404671000}
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+Backend Logs : 2026-06-22
+/api/chat/audio-reply route called
+chat Id : 3 
+ Prompt :  What is the full form of AI?
+New chat 3 loaded 
+ Summary :  
+ messages : [{'role': 'user', 'content': " Or this way I'll turn it on."}, {'role': 'assistant', 'content': "It seems like you're providing instructions or directions, but the sentence is incomplete. Could you please provide more context or detail so that I can assist you better? Are you trying to describe how to turn something on, such as a device, appliance, or system?"}]
+Current Context : [{'role': 'user', 'content': " Or this way I'll turn it on."}, {'role': 'assistant', 'content': "It seems like you're providing instructions or directions, but the sentence is incomplete. Could you please provide more context or detail so that I can assist you better? Are you trying to describe how to turn something on, such as a device, appliance, or system?"}, {'role': 'user', 'content': ' What is the full form of AI?'}]
+Response : {'model': 'qwen-local:latest', 'created_at': '2026-06-22T16:51:49.183716752Z', 'message': {'role': 'assistant', 'content': 'The full form of AI is **Artificial Intelligence**.'}, 'done': True, 'done_reason': 'stop', 'total_duration': 21716958240, 'load_duration': 7493691950, 'prompt_eval_count': 109, 'prompt_eval_duration': 6503922000, 'eval_count': 13, 'eval_duration': 7699683000}
