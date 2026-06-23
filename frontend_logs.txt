@@ -554,3 +554,571 @@ Audio API Called Chat Id : 3
 Response {'status': True, 'message': 'The full form of AI is **Artificial Intelligence**.', 'query': ' What is the full form of AI?'}
 Frontend Logs : 2026-06-22
 Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-22
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 4
+Response {'status': True, 'message': 'I believe there might be some confusion in your question. The term "BSA" typically stands for Business Software Alliance, which is not related to fruits or months.\n\nHowever, if we\'re looking at naming a fruit corresponding to each month of the year (which can sometimes be used as an April Fool\'s joke), here are some common fruit names assigned to each month:\n\n- January: Apple\n- February: Banana\n- March: Cherry\n- April: Grapefruit\n- May: Lemon\n- June: Lime\n- July: Mango\n- August: Orange\n- September: Pear\n- October: Kiwi\n- November: Papaya\n- December: Peach\n\nIf you meant something else or if there\'s a specific BSA fruit you\'re referring to, please clarify and I\'ll be happy to help further!', 'query': ' What is the fruit for a month BSA?'}
+Audio API Called Chat Id : 4
+Response {'status': True, 'message': 'The term "DSA" can have different meanings depending on the context. Here are some common interpretations:\n\n1. **Digital Signature Algorithm**: This refers to a specific method used in digital signatures, such as RSA or ECDSA.\n\n2. **Data Set Association**: In database management systems, it might refer to associations between data sets or tables.\n\n3. **Designated Security Authority**: This is an entity in some security protocols that is responsible for managing and enforcing security policies.\n\n4. **Dissemination System Architecture**: This could be a structured approach to distributing information across different platforms or networks.\n\nIf you can provide more context, I may be able to give a more specific answer. Otherwise, the most common full form of DSA in technical contexts is "Digital Signature Algorithm."', 'query': ' What is the full form of D S A?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 4
+Response {'status': True, 'message': 'The term "AI" (Artificial Intelligence) can be broken down into its components and described in shorter words as follows:\n\n- **A**rtificial: Created by humans.\n- **I**ntelligence: The ability to perceive and understand one’s environment.\n\nSo, a concise way to describe AI would be:\n\n**"Artif. Intel."**\n\nThis abbreviation captures the essence of artificial intelligence using short words that are easy to remember.', 'query': ' What is the full form of AI in short words?'}
+Audio API Called Chat Id : 4
+Response {'status': True, 'message': "It looks like there might be some confusion in your statement. Let's break it down:\n\n- **ANCHER**: This term doesn't have a widely recognized full form or specific meaning in the context of AI or machine learning.\n  \n- **SR LOCK (Software Runtime Lock)**: This is a mechanism used in software development to synchronize access to resources. It ensures that only one thread can execute certain code blocks at a time.\n\n- **AI (Artificial Intelligence)** and **Machine Learning** (ML) are related but distinct domains within the field of AI:\n\n  - **AI**: The broader field that encompasses various techniques, theories, and applications aimed at simulating human intelligence in machines.\n  \n  - **Machine Learning**: A subset of AI focused on developing algorithms and models that allow computers to learn from data without being explicitly programmed.\n\nWhile both AI and machine learning are important domains within the broader field of artificial intelligence, they are not exactly the same. Here's a more detailed comparison:\n\n- **AI**:\n  - Involves techniques such as natural language processing, computer vision, expert systems, robotics, etc.\n  - Can include supervised, unsupervised, and reinforcement learning.\n\n- **Machine Learning**:\n  - A specific subset of AI focused on algorithms and models that allow machines to learn from data.\n  - Uses statistical methods and computational approaches to make predictions or decisions based on input data.\n\nIn summary:\n\n- **AI** includes machine learning as a part of its broader scope, but not all aspects of AI are machine learning.\n  \n- **Machine Learning** is a specific domain within the field of AI.\n\nSo, while it might be tempting to say that AI and machine learning are the same domain, they are not exactly interchangeable terms.", 'query': ' ANCHER IN SR LOCK  Thus AI and leaflaining are same domain.'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': "Hello Gogul! It's nice to meet you. I'm here as your personal AI assistant, Qwen from Alibaba Cloud. How can I assist you today? Do you have any specific questions or tasks in mind that we could tackle together? Whether it’s answering a question, providing information, or just having a conversation, I’m here to help!", 'query': ' My name is Gogul, you are my personal A assistant.'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'Your name is Gogul.', 'query': ' What is my name?'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I am Qwen, an artificial intelligence created by Alibaba Cloud. How can I assist you today?', 'query': ' Who are you?'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'Apologies for any confusion. Under the new name of L, how may I assist you today?', 'query': ' You are not finished.  Now onwards your name is L.'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': "As an AI assistant created by Alibaba Cloud, my primary language is English. However, I can understand and communicate in other languages as well, including Tamil, if that's what you're asking.\n\nIf you'd like to communicate with me in Tamil, could you please provide your message or question in Tamil? If there are any specific tasks or information you need, feel free to ask!", 'query': ' Can you speak Tamil?'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I see you\'ve provided text that appears to be in Arabic. The text "يانا تقبير الناس" doesn\'t have a clear meaning in English.\n\nCould you please rephrase your question or provide more details so I can assist you better? If you need help with something specific, feel free to ask in English and I\'ll do my best to assist you.', 'query': ' يانا تقبير الناس'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'The text "ساعة تركور الانتامل" appears to be in Arabic. While I cannot fully interpret the meaning of this phrase, it seems to contain words that could relate to time or clock-related activities.\n\nCould you please provide more context or specify what you would like help with regarding this text? If you need assistance with something else, feel free to ask!', 'query': ' ساعة تركور الانتامل'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I understand you\'re asking about the word "English." The term "English" refers to:\n\n1. **A Language**: It\'s a West Germanic language that originated from England and is now widely spoken as an official language in many Commonwealth countries.\n2. **The United Kingdom or Great Britain**: Sometimes, "England" can refer to this country.\n\nIf you have any specific questions about the English language or its usage, feel free to ask!', 'query': ' What is English?'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'Sure! List the names of some gods in Tamil and I’ll help with anything else you need regarding them. You can start by listing the names now, and we can go from there.', 'query': " Say, I'll list some gods in Tamil."}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': "It seems like your message is a mix of different languages or symbols that aren't clear. Could you please rephrase it in English? If you have questions about Tamil gods or need help with something specific, feel free to ask!", 'query': ' جسوي جوجل  كمانتتقل'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'It appears your message is a mix of French and another language. I understand you\'re asking "Use me Google, comment tu t\'appelles?" in French.\n\nCould you please clarify or rephrase your request? If you need help with something specific or have a question about Tamil gods, feel free to ask!', 'query': " Use me Google,  comment tu t'appelles ?"}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': "Your message seems to be a mix of languages. Could you please provide more context or clarify what you're asking? Specifically, are you inquiring about the names of some gods in Tamil, or is there something else you need assistance with? If you have a question about Tamil gods or need help with something specific, I'd be happy to assist!", 'query': ' Caman tutapel  Jamapel Bogoui'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'It looks like your message is repeated and seems to be in French. You\'re asking:\n\n"Qu\'est-ce que j\'ai fait pour vous ?"\n\nThis sentence translates to:\n"What have I done for you?"\n\nIf you need assistance with something specific or have a different question, please let me know!', 'query': " Qu'est-ce que j'ai fait pour vous ?  Qu'est-ce que j'ai fait pour vous ?"}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'Your message is in French. You\'re asking:\n\n"Vishwai Google, comment tu t\'appelles ?"\n\nThis translates to:\n"Vishwai Google, what is your name?"\n\nIf you have any other questions or need assistance with something else, feel free to ask!', 'query': " Vishwai Google, comment tu t'appelles ?"}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': "F1 refers to Formula 1, which is the world's premier motorsport championship. It features single-seater formula racing cars manufactured by multiple teams and driven by professional drivers on a series of circuits around the globe. If you have any more questions or need assistance with something else, feel free to ask!", 'query': ' What is F1?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'The distance of a Formula 1 Grand Prix can vary depending on the circuit and the specific race, but it typically ranges from about 300 kilometers (around 190 miles) to over 450 kilometers (about 280 miles). The exact length is determined by the design of the track and may include multiple laps.', 'query': ' What is the distance of a grand prix?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': "I'm sorry, but I need more information to determine your name. Could you please provide that detail or ask a different question? If you have any other inquiries or need assistance with something else, feel free to ask!", 'query': ' What is my name?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'Hello! How can I assist you today? If you have questions about F1 or anything else, feel free to ask.', 'query': ' Hello'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I believe you might be asking "What is Alibaba Cloud?" \n\nAlibaba Cloud is a subsidiary of Alibaba Group that provides a range of cloud computing services and products, including storage, databases, server instances, network services, application hosting, and more. It offers tools for businesses to build scalable applications and platforms in the cloud.\n\nIf you have any other questions or need assistance with something else, feel free to ask!', 'query': ' What is Alibaba clouded?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'It seems like there might be a formatting issue in your message. Could you please provide more details so I can assist you better? If you want to know about Alibaba Cloud, for example, you could rephrase your question or provide the specific information you need help with.', 'query': ' ,  ,'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'The full form of AI is Artificial Intelligence.', 'query': ' What is the full form of AI?'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I\'m not sure what the full form of "BL" might be. Could you please provide more context or clarify your question? If you have any other inquiries or need assistance with something else, feel free to ask!', 'query': ' What is the full form of BL?'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'It appears there was a misunderstanding. The full form of "BL" can vary depending on the context:\n\n- **Blue**: Referring to blue as an adjective.\n- **Baseball Lettering**: Used in sports, particularly for team jerseys or player numbers.\n\nIf you meant something specific like "BL" referring to a particular acronym or term, could you please provide more information? If you have any other questions or need assistance with something else, feel free to ask!', 'query': " Not BL. I'm asking about BL."}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I see, you\'re asking about the full form of "BLB" in relation to dogs.\n\nIn many cultures and contexts, particularly in some African countries, "BLB" (or sometimes "BBL") can be a playful or affectionate way to refer to a female domesticated dog. It is derived from phrases like "Big Lassie Boy."\n\nIf you have any other questions or need assistance with something else, feel free to ask!', 'query': " I'm asking about BLB for dog."}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I understand now. You are asking about the full form of "BLB" in a different context.\n\nIn some African languages and regions, particularly in parts of West Africa where English is often spoken, "BLB" can be an affectionate or playful term used to refer to a female domesticated dog. It\'s derived from phrases like "Big Lassie Boy."\n\nIf you have any other questions or need assistance with something else, feel free to ask!', 'query': ' Not B, the fourth selector of the alphabet B.'}
+Audio API Called Chat Id : 5
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Response {'status': True, 'message': 'It seems like you are using Arabic script and asking about the term "بيليب" in a context related to dogs.\n\nIn some Arabic-speaking regions, particularly in countries where English is also spoken, "بيليب" (Bilib) can be an affectionate or playful way to refer to a female domesticated dog. It\'s derived from phrases like "Big Lassie Boy."\n\nIf you have any other questions or need assistance with something else, feel free to ask!', 'query': ' بيليب للمن'}
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': "I'm sorry, but I don't have access to personal information about users without further context. If you could provide more details such as the platform or specific application where this query is being made, or if you're using a particular service that stores user data, I might be able to assist you better.\n\nIf you want to know your name, please let me know how we can proceed with this information securely and appropriately.", 'query': ' What is my name?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'Hello! My name is Gogul. How may I assist you further today?', 'query': ' Hello, what is your name?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'I understand now. Let me confirm a few things:\n\n- **Your Name**: It seems your name is "Google."\n- **My Name**: My name is Gogul.\n\nIs there anything specific you need help with or are there any other details I can assist you with?', 'query': " Your name is Gwen and my name is only Google. Don't confuse."}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 5
+Response {'status': True, 'message': 'Hello! My name is Gogul. How may I assist you today?', 'query': ' Hi, what is your name?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 1
+Response {'status': True, 'message': 'Your name is GOGUL.', 'query': ' What is my name?'}
+Audio API Called Chat Id : 1
+Response {'status': True, 'message': 'If you have any more questions or need further assistance, feel free to ask! Your name is GOGUL.', 'query': ''}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Audio API Called Chat Id : 1
+Response {'status': True, 'message': "I'm sorry for the misunderstanding, but as a text-based AI, I don't have the capability to visually represent my performance or interact in real-time applications like Zoom. However, you can certainly ask me any other questions or discuss topics related to your query about your name or anything else you're interested in. How may I assist you further?", 'query': ' Can I zoom your performance?'}
+Audio API Called Chat Id : 1
+Response {'status': True, 'message': "My performance differs from CharGPT (likely referring to Claude, a variant of Anthropic's language model) in several ways:\n\n1. **Training Data**: My training data includes a wide range of text sources such as books, articles, and web content. While I draw on extensive training, my responses are tailored to mimic human communication styles rather than being perfectly precise or comprehensive like CharGPT.\n2. **Contextual Understanding**: Unlike some language models that may struggle with context, I am designed to understand the nuances of conversation and provide more coherent and relevant answers.\n3. **Human-Like Interaction**: My aim is to engage in a more natural and human-like dialogue, often using conversational tones and examples from real-world interactions. This can make my responses feel more relatable and less mechanical.\n4. **Directness vs Conciseness**: I tend to provide direct and concise answers when asked straightforward questions like yours about your name. CharGPT may sometimes be more verbose or detailed in its responses, especially if it's attempting to mimic a human-like conversation style.\n5. **Task Focus**: My performance is optimized for understanding and responding to specific types of queries rather than being balanced across multiple tasks as CharGPT might be.\n\nIf you have any other questions about your name or anything else, feel free to ask!", 'query': ' How your performance is different from CharGPT?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Chat API Called what is the full form of GPT  Chat Id : 1
+Response {'status': True, 'message': 'The full form of "GPT" (Generalized Perturbation Theory) typically refers to a specific type of computational method used in nuclear engineering and reactor physics. It\'s not commonly used outside these fields.\n\nHowever, if you\'re referring to other variations like "CharGPT," it likely stands for "Character GPT," which is another name for Claude, a variant of Anthropic\'s language model that uses character-level predictions instead of word-level ones.\n\nIf you meant something else by "GPT," please provide more context so I can assist you better.'}
+Frontend Logs : 2026-06-23
+Chat API Called yes  Chat Id : 1
+Response {'status': True, 'message': 'I see, you\'re referring to the variations of large language models like GPT-3 or CharGPT. Here\'s a breakdown:\n\n1. **GPT (Generative Pre-trained Transformer)**:\n   - This refers to generative pre-trained transformer models developed by Anthropic and formerly Anthropic AI.\n   - Examples include GPT-1, GPT-2, and the latest version, GPT-3.\n\n2. **CharGPT**:\n   - CharGPT is a variant of Anthropic\'s language model that uses character-level predictions instead of word-level ones. It’s designed to be more direct and concise in its responses.\n   - The "Char" part indicates that it focuses on characters (individual letters or characters) rather than words.\n\nIf you have any specific questions about these models or need further information, feel free to ask!'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Chat API Called hello  Chat Id : 5
+Response {'status': True, 'message': 'Hello! How can I assist you today?'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Chat API Called hailo  Chat Id : 4
+Response {'status': True, 'message': 'I\'m sorry, but "hailo" doesn\'t have a clear meaning in standard English or technical contexts related to AI or machine learning. Could you please provide more context about where you encountered this term? \n\nIf you meant something else by "hailo," I\'d be happy to help clarify. If you\'re referring to a specific acronym or term, providing additional details will assist me in giving the correct answer.'}
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23
+Frontend Logs : 2026-06-23

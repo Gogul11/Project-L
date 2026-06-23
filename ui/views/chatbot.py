@@ -4,9 +4,30 @@ from api.speech_api import speak
 from streamlit_mic_recorder import mic_recorder
 import base64
 import asyncio
+import uuid
+import streamlit.components.v1 as components
 
-@st.dialog("Voice")
+@st.dialog(" ", on_dismiss="rerun")
 def voice():
+    st.markdown("""
+<div id="voice-wave" class="voice-wave">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+""", unsafe_allow_html=True)
+    
     audio_input = mic_recorder(
         start_prompt="Start Recording",
         stop_prompt="Stop Recording",
@@ -40,8 +61,8 @@ def voice():
             "content": user_text
         })
 
-        with st.chat_message("user"):
-            st.write(user_text)
+        # with st.chat_message("user"):
+        #     st.write(user_text)
         
         with st.chat_message("assistant"):
             with st.spinner("Processing..."):
@@ -50,24 +71,42 @@ def voice():
                 # st.audio(audio_bytes, format="audio/mp3")
                 audio_base64 = base64.b64encode(audio_bytes).decode()
 
-                st.markdown(
-                    f"""
-                    <audio autoplay>
-                        <source src="data:audio/mp3;base64,{audio_base64}" type="audio/mp3">
-                    </audio>
-                    """,
-                    unsafe_allow_html=True,
-                )
+                audio_id = f"audio-{uuid.uuid4()}"
 
-                st.write(bot_text)
+                components.html(
+                    f"""
+                        <audio id="{audio_id}" autoplay>
+                            <source src="data:audio/mp3;base64,{audio_base64}" type="audio/mp3">
+                        </audio>
+
+                        <script>
+                        const audio = document.getElementById("{audio_id}");
+
+                        function findWave() {{
+    return window.parent.document.getElementById("voice-wave");
+}}
+
+audio.addEventListener("play", () => {{
+    const wave = findWave();
+    if (wave) wave.classList.add("speaking");
+}});
+
+audio.addEventListener("ended", () => {{
+    const wave = findWave();
+    if (wave) wave.classList.remove("speaking");
+}});
+
+                        audio.play();
+                    </script>
+                    """,
+                    height=0,
+                )
+                # st.write(bot_text)
         
         st.session_state.messages.append({
             "role": "assistant",
             "content": bot_text
         })
-
-    if st.button("Close"):
-        st.rerun()
 
 async def chatbot():
     

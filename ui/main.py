@@ -6,11 +6,14 @@ from streamlit_mic_recorder import mic_recorder
 from views.chatbot import chatbot 
 from api.chat_api import get_all_chat, create_new_chat
 from logger import write_log
+from styles import style
 
 st.set_page_config(page_title='Project L', layout="wide")
 write_log(0, f"Frontend Logs : {date.today()}")
 
-
+st.markdown(f"""
+{style}
+""", unsafe_allow_html=True)
 if "page" not in st.session_state:
     st.session_state.page = "Home"
 
