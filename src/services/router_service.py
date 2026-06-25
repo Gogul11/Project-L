@@ -12,11 +12,29 @@ Available Tools:
    - tell me the time
 
 2. get_summary
-   Use when user query has similar intent like:
-   - summarize this chat
-   - what did we discuss
-   - chat summary
-   - summarize conversation
+
+  Use ONLY when the user explicitly refers to ANOTHER chat.
+
+  Valid examples:
+  - summarize chat 5
+  - summary of chat 3
+  - what did we discuss in chat 2
+  - get summary of chat 10
+
+  For get_summary:
+  - Extract chat_id from the query.
+  - chat_id must be greater than 0.
+
+  DO NOT USE get_summary for:
+  - summarize this chat
+  - summarize current chat
+  - summarize our conversation
+  - what did we discuss
+  - summary of this conversation
+  - summary of current conversation
+  - summary of this chat
+
+These refer to the CURRENT conversation and require NO TOOL.
 
 Rules:
 - Return ONLY valid JSON.

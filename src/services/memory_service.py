@@ -12,6 +12,7 @@ class chat_memory_service:
     THRESHOLD = 10
     summary = ""
     summary_running = False
+    title_fixed = False
 
     def __init__(self, msg_len):
         self.MAX_MESSAGES = msg_len
@@ -19,6 +20,7 @@ class chat_memory_service:
         self.conversation = []
         self.summary = ""
         self.summary_running = False
+        self.title_fixed = False
 
     def add_user_message(self, msg, chat_id):
         self.conversation.append({
@@ -53,6 +55,17 @@ class chat_memory_service:
         if self.summary_running:
             return
         
+        if not self.title_fixed and len(self.conversation) >= 6:
+            repo = Chat_repository()
+            if(await repo.get_chat_title(chat_id) == "New L"):
+                title_model = summary_service()
+                title = await title_model.generate_title(self.conversation)
+
+                await repo.update_chat_title(title, chat_id)
+
+            self.title_fixed = True
+
+
         self.summary_running = True
         try:
             if(len(self.conversation) >= self.MAX_MESSAGES):

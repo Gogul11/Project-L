@@ -1231,3 +1231,194 @@ Response {'status': False, 'message': "object dict can't be used in 'await' expr
 Frontend Logs : 2026-06-23
 Chat API Called what is the summary of chat 1 and five and what is the current time   Chat Id : 7
 Response {'status': True, 'message': "Here are the summaries for chat 1 and chat 5, along with the current time:\n\n**Summary of Chat 1:**\n- User Goals: GOGUL seeks clarification about their name.\n- Interests: No clear interests have been identified in this conversation.\n- Preferences: Prefers direct and concise communication styles.\n- Recurring Topics: Name inquiry is a recurring topic.\n- Current Time: 09:58:53 PM\n\n**Summary of Chat 5:**\n- User Goals: GOGUL seeks clarification on the assistant's name and language capabilities, specifically preferring English but acknowledging potential ability in Tamil.\n- Interests: The user is interested in their personal identity (name) and the AI assistant's abilities.\n- Preferences: Prefers clear and direct responses to inquiries about their name and language support.\n- Recurring Topics: Name clarification, language support, and related inquiries.\n- Current Time: 09:58:53 PM"}
+Frontend Logs : 2026-06-23
+Chat API Called what is the time and get me the summary of this coversation  Chat Id : 7
+Response {'status': True, 'message': 'Here is the summary of this conversation:\n\n**Summary:**\n- User Goals: GOGUL seeks clarification about their name.\n- Interests: No clear interests have been identified in this conversation.\n- Preferences: Prefers direct and concise communication styles.\n- Recurring Topics: Name inquiry is a recurring topic.\n- Current Time: 10:06:15 PM\n\nThis summary covers the key points from both chat 1 and any updates made during subsequent conversations.'}
+Frontend Logs : 2026-06-23
+Chat API Called generate a summary for this conversation  Chat Id : 7
+Response {'status': False, 'message': "get_summary() missing 1 required positional argument: 'chat_id'"}
+Frontend Logs : 2026-06-23
+Chat API Called summarize the current conversation  Chat Id : 7
+Response {'status': False, 'message': "get_summary() missing 1 required positional argument: 'chat_id'"}
+Frontend Logs : 2026-06-23
+Chat API Called what is the summary of this chat  Chat Id : 7
+Response {'status': True, 'message': "It seems like there was an issue retrieving a specific summary for the current chat. Could you please provide more details or rephrase your request? I'd be happy to help summarize our conversation!"}
+Frontend Logs : 2026-06-23
+Chat API Called what is the summary of current conversation  Chat Id : 7
+Response {'status': False, 'message': "get_summary() missing 1 required positional argument: 'chat_id'"}
+Frontend Logs : 2026-06-24
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Chat API Called what is the summary of this chat  Chat Id : 7
+Response {'status': True, 'message': "It appears that there isn't a specific chat ID provided for me to summarize. Could you please provide the details or context about which conversation you'd like summarized? If possible, include any relevant chat IDs or timestamps. I'll be happy to help with the summary once we have more information."}
+Frontend Logs : 2026-06-24
+Chat API Called what is the summary of current chat  Chat Id : 7
+Response {'status': True, 'message': "Based on the tool result, there isn't a specific summary available for chat ID 0. Could you please provide more context or specify which conversation you would like summarized? I'll be happy to help once we have the necessary details."}
+Frontend Logs : 2026-06-24
+Chat API Called what is the summary of current chat  Chat Id : 7
+Response {'status': True, 'message': "I apologize for any confusion, but without additional context such as a specific chat ID or detailed content from the conversation, it's challenging to provide an accurate summary. Could you please provide more information about which conversation you would like summarized? For example, if this is your most recent chat, could you share the details or some key points of our discussion so far?"}
+Frontend Logs : 2026-06-24
+Chat API Called summarize this chat based on the recent conversation  Chat Id : 7
+Response {'status': True, 'message': "Sure, I'll do my best to summarize the recent conversation based on the information available. Could you please provide more details from the recent conversation, such as the main topics discussed or any specific points of interest? This will help in creating a more accurate summary."}
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Chat API Called summarize the current conversation  Chat Id : 1
+Response {'status': True, 'message': '### Summary of Conversation\n\n**User Goals:**\n- GOGUL seeks clarification about their name and may be looking for assistance with managing personal information.\n\n**Active Projects/Interests:**\n- No specific ongoing projects or clear interests have been identified.\n  \n**Preferences:**\n- There seems to be a preference for direct and concise responses.\n\n**Recurring Topics:**\n- Name inquiry (asked multiple times by GOGUL).\n\n### Updated Memory Summary\n\nGOGUL seeks clarification about their name in the conversation. They may also be looking for assistance with managing personal information. No specific ongoing projects or clear interests have been identified, though preferences seem to lean towards straightforward and direct communication styles.'}
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Frontend Logs : 2026-06-24
+Chat API Called generate a summary of the current conversation  Chat Id : 4
+Response {'status': True, 'message': 'Certainly! Here is a summary of our conversation:\n\n**Summary:**\n- You asked for the full form of "BSA," which stands for Business Software Alliance.\n- I explained that BSA is not related to fruits or months, but rather refers to a software alliance in business.\n\n- Subsequently, you mentioned "DSA" and asked for its full form. \n  - I clarified that "DSA" can have different meanings:\n    - Digital Signature Algorithm: Used in digital signatures.\n    - Data Set Association: In database management systems.\n    - Designated Security Authority: An entity responsible for managing security policies.\n    - Dissemination System Architecture: A structured approach to distributing information.\n\n- Finally, you asked about the full form of "AI" (Artificial Intelligence).\n  - I provided a concise way to describe AI using short words: **"Artif. Intel."**\n\nIf you have any more specific questions or if there was some context missing from our conversation, please let me know!'}
+Frontend Logs : 2026-06-25
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-25
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is the full of AI  Chat Id : 8
+Response {'status': True, 'message': "Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. The field encompasses various technologies and techniques aimed at creating intelligent machines that can perform tasks that typically require human intelligence.\n\nKey aspects of AI include:\n\n1. **Machine Learning**: A subset of AI where algorithms enable computers to learn from data without being explicitly programmed. Techniques like supervised learning (where the algorithm learns from labeled data), unsupervised learning (learning from unlabeled data), and reinforcement learning are common methods in this domain.\n\n2. **Deep Learning**: An advanced form of machine learning inspired by neural networks, it uses multiple layers of processing units to learn complex patterns in data. It's a subfield of AI that has seen significant advances thanks to the availability of large datasets and powerful computing resources.\n\n3. **Natural Language Processing (NLP)**: This field focuses on enabling machines to understand, interpret, and generate human language. Applications include chatbots, virtual assistants, sentiment analysis, and more complex tasks like translating languages or summarizing texts.\n\n4. **Computer Vision**: AI techniques used to enable computers to process visual data such as images and videos, much in the same way humans do with their eyes. This includes object recognition, image classification, facial detection, and other related applications.\n\n5. **Robotics**: Combines AI, electronics, mechanics, and control systems to build intelligent machines that can interact with the world around them.\n\n6. **Expert Systems**: Specialized software programs designed to solve problems within specific domains using the knowledge of experts in those fields.\n\n7. **AI Ethics**: The study and practice of moral principles guiding the creation and use of AI systems. This includes issues like bias, privacy, accountability, transparency, and more.\n\n8. **Applications**: AI is applied across a wide range of industries including healthcare (diagnosis and treatment), finance (risk assessment and fraud detection), automotive (self-driving cars), manufacturing (predictive maintenance), and more.\n\nThe field of AI continues to evolve rapidly with advancements in hardware technology, large-scale data availability, and algorithmic improvements. As AI systems become more sophisticated, they are transforming various industries and have the potential to solve complex problems that were previously challenging for humans or machines."}
+Frontend Logs : 2026-06-25
+Audio API Called Chat Id : 8
+Response {'status': True, 'message': 'Yes, deep learning is a subset of artificial intelligence (AI). Deep learning uses neural networks with multiple layers to learn from data, which makes it a specific approach within the broader field of AI.', 'query': ' Yes or no, that deep learning and artificial intelligence comes under same domain.'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Audio API Called Chat Id : 8
+Response {'status': True, 'message': 'Deep learning and planning are related but distinct areas in AI. Deep learning focuses on enabling machines to process complex data through neural networks, while planning involves developing algorithms that enable decision-making based on problem constraints and objectives.\n\nGiven your request for deep learning-based planning algorithms, there are several approaches you can consider:\n\n1. **Hierarchical Temporal Memory (HTM)**: HTMs use a hierarchical architecture inspired by the neocortex to process temporal sequences of inputs or outputs. This approach can be used for tasks that involve sequential decision-making and data processing.\n\n2. **Reinforcement Learning with Deep Neural Networks**: While reinforcement learning itself is not deep learning, it often uses neural networks as value functions or policy estimators. Techniques like Policy Gradient methods (e.g., REINFORCE) combined with neural networks can be used for planning tasks where the agent learns to maximize a reward over time.\n\nHere are two specific examples of deep learning-based algorithms that can be applied to planning problems:\n\n1. **Reinforcement Learning with Deep Q-Networks (DQNs)**:\n   - **Overview**: DQN uses neural networks to estimate the value function for reinforcement learning tasks, enabling it to learn optimal actions.\n   - **Application**: You can use a DQN to create an agent that learns through trial and error how to perform specific planning tasks in dynamic environments.\n\n2. **Actor-Critic Methods**:\n   - **Overview**: Actor-critic methods combine the actor (policy network) with the critic (value function network) to improve learning efficiency.\n   - **Application**: These methods are useful for complex planning tasks where both the decision-making process and its value need to be learned.\n\nThese algorithms can be adapted depending on your specific problem, data characteristics, and computational resources.', 'query': ' List Me 2 Deep Planning Algorithms'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called ML full form , no definition needed  Chat Id : 8
+Response {'status': True, 'message': 'ML stands for Machine Learning.'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called hi  Chat Id : 1
+Response {'status': True, 'message': 'Hello! How can I assist you today? Do you have any questions about your name or need clarification on something else?'}
+Frontend Logs : 2026-06-25
+Chat API Called hello  Chat Id : 1
+Response {'status': True, 'message': 'Hello! How can I assist you today? Do you have any specific questions about your name or need assistance with managing personal information?'}
+Frontend Logs : 2026-06-25
+Chat API Called what is the time  Chat Id : 1
+Response {'status': True, 'message': 'The current time is 01:49:56 PM. How can I assist you further?'}
+Frontend Logs : 2026-06-25
+Chat API Called ou  Chat Id : 1
+Response {'status': True, 'message': 'It seems like you might have meant to say "oo." If you have any questions about your name or need assistance with something else, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called hi  Chat Id : 1
+Response {'status': True, 'message': 'Hello! How can I assist you today? Do you have any specific questions about your name or need help with managing personal information?'}
+Frontend Logs : 2026-06-25
+Chat API Called what  Chat Id : 1
+Response {'status': True, 'message': 'Hello! The current time is 01:52:26 PM. How can I assist you today? Do you have any specific questions about your name or need help with managing personal information?'}
+Frontend Logs : 2026-06-25
+Chat API Called what  Chat Id : 1
+Response {'status': True, 'message': 'Hello! The current time is 01:53:49 PM. How can I assist you today? Do you have any specific questions about your name or need help with managing personal information?'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called hello, what is SLM ??  Chat Id : 1
+Response {'status': True, 'message': "SLM stands for Selective Laser Melting. It's a manufacturing process used in additive manufacturing technology to create three-dimensional parts from a powder bed of metal or other materials. During the process:\n\n1. A laser beam selectively melts small regions of a powdered material.\n2. These melted areas fuse together, layer by layer, until the part is complete.\n\nSLM is often used for creating intricate geometries and complex structures that might be difficult to produce using traditional subtractive manufacturing techniques like machining or casting. It's commonly employed in industries such as aerospace, automotive, and medical device manufacturing due to its ability to produce near-net-shape parts with high precision and accuracy."}
+Frontend Logs : 2026-06-25
+Chat API Called no in the context of AI  Chat Id : 1
+Response {'status': True, 'message': 'I see! In the context of AI, SLM likely stands for Semantic Language Modeling or a similar term used in different contexts within artificial intelligence research.\n\nHere are some possibilities:\n\n1. **Semantic Language Model (SLM)**: This could refer to a type of machine learning model designed to understand and generate human-like language based on semantic meaning rather than just syntactic structure.\n\n2. **Synthetic Language Modeling**: Some researchers use variations or derivatives of this term in their work, particularly if they are focusing specifically on natural language processing (NLP) tasks.\n\n3. **Semantic Learning Model (SLM)**: In some contexts, especially in deep learning research, models that incorporate semantic information might be referred to as "semantic learning models."\n\n4. **Selectively Learned Machine (SLM)**: This term could be used in a specific context related to AI where the model is selectively trained or optimized based on certain criteria.\n\nIf you have more context about where this term is being used, I can provide a more precise explanation!'}
+Frontend Logs : 2026-06-25
+Chat API Called LLM  Chat Id : 1
+Response {'status': True, 'message': 'In the context of artificial intelligence and natural language processing (NLP), LLM typically stands for **Large Language Model**. This refers to advanced models like GPT-3 or other similar large-scale neural networks that are trained on vast amounts of text data from various sources, including books, websites, social media, etc.\n\nSome key points about Large Language Models:\n\n1. **Size and Data Volume**: They are usually very large and complex, capable of processing and generating long-form text.\n2. **Purpose**: They are designed to understand context, generate coherent responses, answer questions, translate languages, summarize texts, and perform other language-related tasks.\n3. **Applications**: These models have a wide range of applications in areas such as chatbots, customer service, content generation, translation, and more.\n\nSo if you\'re referring to "SLM" in the context of AI, it\'s likely that LLM is what you mean, or there might be another specific context I\'m missing. If you could provide more details about where this term is being used, I can offer a more precise explanation!'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is the summary of this chat  Chat Id : 1
+Response {'status': True, 'message': 'Sure, here’s a brief summary of our conversation:\n\n**Summary:**\n\nIn our chat, the initial query was asking what "SLM" meant. Given that the context wasn\'t specified, I provided multiple potential meanings for SLM across different fields and contexts within AI.\n\n1. **Selective Laser Melting (SLM)**: A manufacturing process used in additive manufacturing to create 3D parts from powdered materials.\n2. **Semantic Language Model (SLM)**: In natural language processing, a type of machine learning model designed to understand and generate human-like language based on semantic meaning rather than just syntactic structure.\n\nI also mentioned variations or similar terms that could fit the context in certain AI research contexts like "Synthetic Language Modeling" or "Selectively Learned Machine."\n\nIf you were specifically looking for information about "Large Language Models" (LLMs), I provided details about what they are, their purpose, and applications. Let me know if this summary aligns with your understanding or if there\'s anything else you\'d like to discuss!'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called get me the summary of chat 1  Chat Id : 2
+Response {'status': False, 'message': 'no such column: title'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is the summary of chat one  Chat Id : 2
+Response {'status': False, 'message': 'no such column: title'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is the summary of chat one  Chat Id : 2
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Response {'status': True, 'message': "Based on the information provided, there isn't any specific summary available for Chat ID 1. Could you please provide more details or context about the content of Chat ID 1 so I can assist further?"}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is DL and ML  Chat Id : 1
+Response {'status': True, 'message': 'Sure, let’s break down the terms **DL** (Deep Learning) and **ML** (Machine Learning).\n\n### Machine Learning (ML)\nMachine Learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. The primary goal is to develop algorithms that can make predictions or decisions based on historical data.\n\nKey components of ML:\n1. **Data**: Historical datasets used for training the model.\n2. **Algorithms**: Various methods like linear regression, decision trees, and neural networks are used to create models.\n3. **Model Training**: The process where a model is trained using the provided data to learn patterns and features.\n4. **Evaluation**: Metrics such as accuracy, precision, recall, F1 score, etc., are used to evaluate how well the model performs.\n\n### Deep Learning (DL)\nDeep Learning is a subset of Machine Learning that uses neural networks with multiple layers to extract hierarchical representations from raw input data. These deep architectures can automatically learn features at different levels of abstraction, making them particularly powerful for complex tasks such as image recognition, speech recognition, and natural language processing.\n\nKey points about Deep Learning:\n1. **Neural Networks**: DL builds on the concept of artificial neural networks with multiple layers.\n2. **Training Process**: Often involves training very large models (e.g., deep convolutional neural networks) using large datasets like ImageNet or thousands of annotated images.\n3. **Advantages**:\n   - Can automatically learn features from raw data.\n   - Effective for handling high-dimensional and complex data.\n4. **Applications**:\n   - Computer vision\n   - Natural language processing\n   - Speech recognition\n   - Autonomous vehicles\n\n### Summary\n- **Machine Learning (ML)**: Focuses on algorithms that enable computers to make decisions based on historical data without explicit programming.\n- **Deep Learning (DL)**: A specialized form of ML that uses neural networks with multiple layers, automatically learning features from raw input data and is particularly effective for complex tasks.\n\nIf you have any more specific questions or need further clarification on either DL or ML, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called just list two algorithms dont need detailed explanation  Chat Id : 1
+Response {'status': True, 'message': "Sure, here are two algorithms that don't require detailed explanations:\n\n### Two Algorithms in Machine Learning (ML)\n1. **Linear Regression**\n   - A simple algorithm used for regression tasks where the relationship between the input features and the output is modeled using a linear function.\n2. **Support Vector Machines (SVM)**\n   - An algorithm used for classification and regression tasks that finds the hyperplane in an N-dimensional space that distinctly separates the two classes of data.\n\nThese algorithms are fundamental and widely used in machine learning."}
+Frontend Logs : 2026-06-25
+Chat API Called what is AI in simple words  Chat Id : 1
+Response {'status': True, 'message': "Sure, here's a simple explanation of **AI** (Artificial Intelligence):\n\n### Artificial Intelligence (AI)\nArtificial Intelligence refers to the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction.\n\n#### Key Points:\n1. **Intelligence Mimicry**: AI aims to create machines that can perform tasks requiring smart or intelligent behavior.\n2. **Components**:\n   - **Learning**: Machines learn from data to improve performance without being explicitly programmed.\n   - **Reasoning**: They use logic and inference to make decisions based on available information.\n   - **Self-correction**: Through feedback loops, AI systems can adjust their algorithms to perform better over time.\n\n### Examples of AI\n- **Speech Recognition**: Understanding and processing human speech.\n- **Computer Vision**: Analyzing images or videos to identify objects, scenes, or activities.\n- **Natural Language Processing (NLP)**: Interpreting and generating text, including chatbots and language translation.\n- **Machine Learning**: Training models on data to make predictions or decisions.\n\nIn simpler terms, AI is about creating smart machines that can perform tasks like humans do but often more efficiently or consistently."}
+Frontend Logs : 2026-06-25
+Chat API Called who is the father of AI  Chat Id : 1
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Response {'status': True, 'message': 'The concept of artificial intelligence (AI) has roots in various fields and minds over many decades, but it\'s challenging to attribute the title "father" to a single individual. However, there are several key figures who have made significant contributions to the development of AI:\n\n1. **Alan Turing**:\n   - Known for his work on breaking the Enigma code during World War II.\n   - In 1950, he published the paper "Computing Machinery and Intelligence," which introduced the concept of what is now known as the Turing Test.\n\n2. **John McCarthy**:\n   - Often referred to as one of the founding fathers of AI.\n   - Coined the term "artificial intelligence" in 1956 during a conference at Dartmouth College.\n   - Developed programming languages like LISP, which was influential in early AI research.\n\n3. **Arthur Samuel**:\n   - Created the first self-learning computer program to play checkers (1952).\n   - Contributed significantly to the field of machine learning and pattern recognition.\n\n4. **Frank Rosenblatt**:\n   - Developed the perceptron, a type of neural network model.\n   - This work laid foundational concepts for later developments in AI.\n\nWhile these individuals have made pioneering contributions to the field, it\'s important to note that AI is a collaborative effort involving many researchers and practitioners over several decades. The development of AI has evolved through various stages, with each breakthrough building upon previous ones.\n\nSo while Alan Turing and John McCarthy are often mentioned as key figures in the history of AI, they represent different phases of its evolution rather than being considered the "father" of AI in a strict sense.'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is use of AI in robotics  Chat Id : 1
+Response {'status': True, 'message': 'Artificial Intelligence (AI) plays a crucial role in robotics by enabling robots to perform tasks more efficiently and effectively. Here are some key uses of AI in robotics:\n\n1. **Perception and Sensing**:\n   - **Computer Vision**: Robots equipped with cameras can use computer vision algorithms to recognize objects, interpret visual scenes, and understand the environment.\n   - **Sensor Data Processing**: AI techniques help process sensor data from various types of sensors (e.g., LIDAR, ultrasonic, infrared) to enable robots to navigate and interact with their surroundings.\n\n2. **Motion Planning**:\n   - AI algorithms are used to plan the most efficient paths for robots to move through complex environments. Techniques like path planning and motion planning help ensure that robots can reach their targets without collisions.\n   \n3. **Control Systems**:\n   - AI is used in control systems to make decisions based on sensor inputs and pre-programmed rules. This helps robots adapt to changing conditions and adjust their actions accordingly.\n\n4. **Learning and Adaptation**:\n   - Robots equipped with machine learning algorithms can learn from experience, improving over time. This allows them to handle new situations without needing extensive programming.\n   \n5. **Navigation**:\n   - AI techniques like pathfinding, localization, and mapping are used to help robots navigate through unknown or dynamic environments.\n\n6. **Decision-Making**:\n   - Robots can use AI algorithms to make decisions based on complex data inputs, such as choosing the best course of action in a given environment.\n\n7. **Human-Robot Interaction (HRI)**:\n   - AI is employed to develop interactive systems that allow humans and robots to communicate effectively. This includes natural language processing for voice commands and dialogue models.\n   \n8. **Task Automation**:\n   - Robots can automate repetitive tasks using machine learning algorithms, reducing the need for human intervention.\n\n9. **Healthcare Robotics**:\n   - AI is used in robotics for medical applications such as surgical assistance, rehabilitation, and patient monitoring.\n\n10. **Manufacturing and Assembly Lines**:\n    - AI helps robots handle complex assembly tasks, quality control, and logistics optimization within manufacturing environments.\n\n11. **Agriculture and Farming**:\n    - Robots equipped with AI can assist in tasks like crop monitoring, harvesting, and weed management.\n\n12. **Defense and Security**:\n    - AI is used to develop autonomous robots for surveillance, reconnaissance, and security applications.\n\n13. **Expedition Robotics (Exploration)**:\n    - Robots designed for space exploration or underwater robotics use AI to navigate extreme environments.\n\nBy integrating these techniques into robotic systems, AI enhances the capabilities of robots, making them more versatile, efficient, and capable of performing tasks that are challenging for traditional machines.'}
+Frontend Logs : 2026-06-25
+Chat API Called what is RPA  Chat Id : 1
+Response {'status': True, 'message': 'RPA stands for **Robotic Process Automation** (RPA). It is a technology that enables software applications to simulate human interaction with digital systems on the interface level. Essentially, it automates repetitive and rule-based tasks that are typically performed by humans.\n\n### Key Components of RPA:\n1. **Robots**: These are software programs designed to mimic human interactions.\n2. **Workflows**: Pre-defined sequences of actions that robots perform.\n3. **Rules and Interfaces**: The rules define the tasks, and interfaces allow the robot to interact with various systems (e.g., web forms, databases).\n\n### Applications:\nRPA is widely used in various industries to automate mundane and time-consuming processes, thereby reducing manual errors, improving efficiency, and freeing up human resources for more complex or creative work.\n\n#### Benefits of RPA:\n1. **Cost Reduction**: Reduces labor costs by automating routine tasks.\n2. **Increased Efficiency**: Speeds up processing times and reduces cycle time.\n3. **Improved Accuracy**: Minimizes human errors through automation.\n4. **Scalability**: Easily scales operations as needed without additional resource investment.\n\n### Industries Where RPA is Commonly Used:\n1. **Financial Services**: Processing transactions, reconciling accounts, and automating compliance tasks.\n2. **Healthcare**: Medical claims processing, appointment scheduling, and patient data management.\n3. **Manufacturing**: Production order management, inventory control, and quality assurance.\n4. **Government and Public Sector**: Administrative processes, benefit eligibility checks, and tax filings.\n5. **Retail and E-commerce**: Order fulfillment, customer service, and supply chain management.\n\n### Tools and Platforms:\nRPA solutions are available as software tools or integrated into existing platforms from various vendors such as Automation Anywhere, Blue Prism, UiPath, and others.\n\nBy automating repetitive tasks through RPA, organizations can focus on innovation and strategic initiatives rather than manual data entry and process execution.'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is summary of chat one   Chat Id : 2
+Response {'status': True, 'message': 'The summary for Chat ID 1 is as follows:\n\n- **User Goals:** The user seeks clarification on the term "SLM" in the context of Artificial Intelligence (AI), with a specific inquiry about its meaning.\n- **Active Projects:** There were no specific active projects or ongoing tasks mentioned.\n- **Interests:** Users have interests in AI and related technologies. They are particularly interested in understanding definitions and explanations for technical terms within AI and related fields like Natural Language Processing (NLP).\n- **Preferences:** The user prefers clear, concise information and context-specific explanations. They appreciate detailed breakdowns of different subfields within AI.\n- **Recurring Topics:** The topics discussed include technical terms within AI and their meanings in various contexts, especially focusing on NLP. Users also show interest in clarifying specific AI-related concepts.\n\n**Updated Memory Summary:** The conversation indicates that the user is trying to understand a term "SLM" used in AI. Specifically, they are interested in understanding its meaning in the context of Semantic Language Modeling (NLP) and other related fields like additive manufacturing technology. Users have shown interests in specific technical terms within AI and their applications across different domains. They prefer detailed explanations and context-specific information to clarify ambiguous technical terms.'}
+Frontend Logs : 2026-06-25
+Chat API Called what is the summary of the chat Large Language Model(LLM)  Chat Id : 2
+Response {'status': False, 'message': 'Expecting value: line 2 column 41 (char 42)'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called what is the summary of chat 1  Chat Id : 2
+Response {'status': True, 'message': 'Based on the summary provided for Chat ID 1:\n\n- **User Goals:** The user seeks clarification on an unknown term "SLM" in the context of AI, with a specific inquiry about its meaning.\n- **Active Projects:** No specific active projects or ongoing tasks were mentioned.\n- **Interests:** Users have interests in Artificial Intelligence (AI) and related technologies. They are curious about definitions and explanations for technical terms within AI and related fields like natural language processing (NLP).\n- **Preferences:** The user prefers clear, concise information and context-specific explanations. They appreciate detailed breakdowns of different subfields within AI.\n- **Recurring Topics:** Technical terms within AI and their meanings in various contexts. Users also show interest in clarifying specific AI-related concepts.\n\n**Updated Memory Summary:**\nThe conversation reveals that the user is trying to understand a technical term "SLM" used in AI. The user seeks definitions for SLM, focusing particularly on its meaning in the context of NLP (Semantic Language Modeling) and other related fields like additive manufacturing technology. Users have shown interests in specific technical terms within AI and their applications across different domains. They prefer detailed explanations and context-specific information to clarify ambiguous technical terms.\n\nIf you need further assistance or more details, please let me know!'}

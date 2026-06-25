@@ -80,3 +80,35 @@ Updated Memory Summary:
       await repo.update_chat_summary(summary.json()['response'], chat_id)
 
       return summary.json()["response"]
+    
+    async def generate_title(self, messages):
+      text = ""
+
+      for msg in messages:
+         text += f"{msg['role']} : {msg['content']}\n"
+      
+      prompt = f"""
+You are an AI assistant that generates concise chat titles.
+
+Based on the conversation provided, generate a short and descriptive title that captures the main topic or intent of the discussion.
+
+Rules:
+- Return ONLY the title.
+- Do NOT include quotes, markdown, prefixes, explanations, or additional text.
+- Keep the title between 3 and 5 words.
+- Use title case when appropriate.
+- Focus on the primary subject of the conversation.
+- If multiple topics are discussed, choose the most recent or dominant one.
+
+Conversation:
+{text}
+
+Title:
+"""
+
+      model = model_service()
+      title_response = await model.genreate(prompt)
+
+      write_log(1, f"Title generated : {title_response.json()['response']}")
+
+      return title_response.json()["response"]

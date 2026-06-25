@@ -1,10 +1,10 @@
 from ..repository.chat_repository import Chat_repository
 
-async def get_summary(chat_id):
+async def get_summary(**args):
     repo = Chat_repository()
 
-    res = await repo.get_chat_summary(chat_id)
+    res = await repo.get_chat_summary(**args)
 
     return {
-        f"summary of chat id {chat_id}" : res
+        f"summary of chat id {args}" : res
     }

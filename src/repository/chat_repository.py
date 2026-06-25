@@ -119,3 +119,24 @@ class Chat_repository:
         ]
 
         return messages
+    
+    async def update_chat_title(self, title : str, chat_id : int):
+        cursor = conn.cursor()
+    
+        cursor.execute("""
+        UPDATE chats SET title = ? where chat_id = ? 
+        """
+        , (title, chat_id))
+
+        conn.commit()
+
+        return True
+    
+    async def get_chat_title(self, chat_id : int):
+        cursor = conn.cursor()
+
+        cursor.execute("SELECT title from chats where chat_id = ?", (chat_id,))
+        
+        old_title = cursor.fetchone()[0]
+
+        return old_title
