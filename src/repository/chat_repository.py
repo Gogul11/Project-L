@@ -140,3 +140,12 @@ class Chat_repository:
         old_title = cursor.fetchone()[0]
 
         return old_title
+    
+    async def list_chats(self):
+        cursor = conn.cursor()
+
+        cursor.execute("""SELECT * FROM chats""")
+
+        chats = cursor.fetchall()
+
+        return chats

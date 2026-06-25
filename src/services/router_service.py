@@ -36,6 +36,18 @@ Available Tools:
 
 These refer to the CURRENT conversation and require NO TOOL.
 
+3. list_chats
+   Use when user wants to see available chats.
+
+   Examples:
+   - show my chats
+   - list chats
+   - show all chats
+   - what chats do I have
+   - display chat history
+   - show conversation list
+   - list all conversations
+
 Rules:
 - Return ONLY valid JSON.
 - Always return a JSON array.
@@ -63,6 +75,16 @@ Summary of chat 1 and chat 5:
 [
   {{"tool":"get_summary","args":{{"chat_id":1}}}},
   {{"tool":"get_summary","args":{{"chat_id":5}}}}
+]
+
+List chats:
+[
+  {{"tool":"list_chats","args":{{}}}}
+]
+
+Show all conversations:
+[
+  {{"tool":"list_chats","args":{{}}}}
 ]
 
 No tool needed:
