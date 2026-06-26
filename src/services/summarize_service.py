@@ -1,6 +1,8 @@
 from .model_service import model_service
 from ..log_service import write_log
 from ..repository.chat_repository import Chat_repository
+
+model = model_service()
 class summary_service:
     
     async def summarize(self, old_summary,messages, chat_id):
@@ -70,7 +72,6 @@ Recurring Topics:
 Updated Memory Summary:
 <final concise memory paragraph>
 """
-      model = model_service()
       summary = await model.genreate(prompt)
 
       write_log(1, f"Summary Text : {text}")
@@ -105,8 +106,6 @@ Conversation:
 
 Title:
 """
-
-      model = model_service()
       title_response = await model.genreate(prompt)
 
       write_log(1, f"Title generated : {title_response.json()['response']}")

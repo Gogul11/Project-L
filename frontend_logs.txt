@@ -1453,3 +1453,409 @@ Frontend Logs : 2026-06-25
 Chat API Called take a list of the old chats and find out the chat related to AI and return its id  Chat Id : 4
 Response {'status': True, 'message': 'Based on the summary provided, the chat related to AI is Chat ID 1.\n\nHere\'s a breakdown:\n- Memory Update Summary: The user seeks clarification on an unknown term "SLM" in the context of AI.\n- Interests: The user has interests in Artificial Intelligence (AI) and its various applications.\n- Preferences: They prefer clear, concise information with detailed explanations for technical terms within AI.\n\nTherefore, Chat ID 1 is related to AI.'}
 Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called how much you know about linux  Chat Id : 6
+Response {'status': True, 'message': "I have a good understanding of Linux and can provide information on various aspects of it. Here are some key areas where I'm knowledgeable:\n\n1. File systems: Ext2, Ext3, Ext4, XFS, JFS, Btrfs.\n2. Command-line tools: ls, mkdir, cp, mv, rm, grep, sed, awk, etc.\n3. Package managers: apt (Debian/Ubuntu), yum (Red Hat/CentOS), dpkg, rpm.\n4. System administration commands: systemctl, reboot, shutdown, mount, unmount, etc.\n5. Networking tools: ping, traceroute, netstat, tcpdump, iptables, etc.\n6. Security and monitoring tools: fail2ban, ntpd, rsyslog, syslog-ng, etc.\n7. Booting process: initramfs, GRUB bootloader configuration.\n8. System services management: systemd, sysvinit (for older systems).\n9. File permissions and ownership.\n10. Basic shell scripting with scripts like bashrc or crontab.\n11. Configuration files for various services and system settings.\n\nI can help you understand how to use these tools, troubleshoot common issues, configure your Linux environment, and perform various tasks in a Linux operating system. If you have any specific questions about Linux concepts, commands, or troubleshooting scenarios, feel free to ask!"}
+Frontend Logs : 2026-06-25
+Chat API Called which command is used to find the process id based on the port  Chat Id : 6
+Response {'status': True, 'message': "To find the process ID (PID) of a service running on a particular port using `Linux`, you can use the following command:\n\n```bash\nsudo lsof -i :<port_number>\n```\n\nHere's a breakdown of how this works:\n- `lsof` is a utility that lists open files. By adding `-i`, it includes network connections.\n- `<port_number>` should be replaced with the specific port number you are interested in (e.g., `80` for HTTP or `22` for SSH).\n\nFor example, to find the PID of the process running on port 80:\n\n```bash\nsudo lsof -i :80\n```\n\nThis command will display all processes that have an open connection on the specified port. If you are using a different operating system like macOS or want additional details, other commands such as `netstat` might be more appropriate.\n\nOn some systems, you may also use:\n\n```bash\nsudo netstat -tulnp | grep :<port_number>\n```\n\nThis command uses `netstat`, which lists all network connections and listening ports. The `-tulnp` options filter for TCP (unspecified), UDP, listening state, with process ID and name information.\n\nFor example:\n\n```bash\nsudo netstat -tulnp | grep :80\n```\n\nThis will give you more detailed information about the processes using a specific port number, including their PID."}
+Frontend Logs : 2026-06-25
+Chat API Called do you know about tmux  Chat Id : 6
+Response {'status': True, 'message': "Yes, I'm familiar with `tmux`, which is a terminal multiplexer that allows multiple terminal sessions to be created and maintained simultaneously in one window.\n\nHere are some key features and commands of `tmux`:\n\n### Basic Usage:\n- **Starting a new session:**\n  ```bash\n  tmux new -s <session_name>\n  ```\n\n- **Attaching an existing session:**\n  ```bash\n  tmux attach -t <session_name>\n  ```\n\n- **Detaching from a session:**\n  To detach, press `Ctrl + b`, then type `d`. You can later reattach to the same session using:\n  ```bash\n  tmux attach -t <session_name>\n  ```\n\n### Session Management:\n- **List sessions:**\n  ```bash\n  tmux ls\n  ```\n\n- **Kill a session:**\n  ```bash\n  tmux kill-session -t <session_name>\n  ```\n\n### Window and Pane Navigation:\n- **Create new window:**\n  Press `Ctrl + b`, then type `n`.\n\n- **Switch to another window:**\n  Press `Ctrl + b`, then type the number of the window.\n\n- **Split a pane vertically (|) or horizontally (/):**\n  ```bash\n  Ctrl + b, | or /\n  ```\n\n- **Close a window:**\n  Press `Ctrl + k`.\n\n### Miscellaneous Commands:\n- **List panes in current window:**\n  ```bash\n  tmux list-pane\n  ```\n\n- **Kill a pane (panes are displayed as rows):**\n  ```bash\n  Ctrl + b, x, followed by the row number of the pane.\n  ```\n\n- **Reopen a closed pane:**\n  You can reattach to the last pane using:\n  ```bash\n  tmux attach -t <session_name>:<window_number>\n  ```\n\n### Keybindings:\n- `Ctrl + b` is often used as a prefix for keybindings.\n\n### Saving and Restoring Sessions:\n- **Save session:**\n  ```bash\n  tmux save-session -p -s <session_name> > ~/.tmux.session\n  ```\n  To restore the session:\n  ```bash\n  tmux load-session -p -f ~/.tmux.session\n  ```\n\n### Commonly Used Shortcuts:\n- `Ctrl + a` is often used as an alias for `Ctrl + b`.\n\n### Configuration Files:\n- The configuration file is usually located at `~/.tmux.conf`.\n- You can customize your session and window settings in this file.\n\nThese are some of the basic commands and features you'll find useful when working with `tmux`. If you have any specific questions or need more detailed information on a particular feature, feel free to ask!"}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called create a new terminal session with name demo-session  Chat Id : 7
+Response {'status': True, 'message': 'A new terminal session named `demo-session` has been created successfully. You can now use this session to run commands or execute scripts as needed. How may I assist you further with this session?'}
+Frontend Logs : 2026-06-25
+Chat API Called open the terminal with the session demo-session  Chat Id : 7
+Response {'status': True, 'message': 'The terminal session named `demo-session` has been opened successfully. You can now start using it to run commands or execute scripts.\n\nIf you need any assistance with the terminal, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called open a new terminal  Chat Id : 7
+Response {'status': True, 'message': 'A new terminal session named `L session` has been created successfully. You can now use this session to run commands or execute scripts as needed.\n\nIf you need any assistance with the terminal, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called start a terminal with it  Chat Id : 7
+Response {'status': True, 'message': 'A new terminal has been opened successfully. The session name for this terminal is `L session`. You can now start using it to run commands or execute scripts.\n\nIf you need any assistance with the terminal, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called class router_service:
+
+    def build_prompt(self, prompt):
+
+        return f"""
+
+You are a tool router.
+
+
+
+Available Tools:
+
+
+
+1. get_time
+
+   Use when user query has similar intent like:
+
+   - current time
+
+   - what time is it
+
+   - tell me the time
+
+
+
+2. get_summary
+
+
+
+  Use ONLY when the user explicitly refers to ANOTHER chat.
+
+
+
+  Valid examples:
+
+  - summarize chat 5
+
+  - summary of chat 3
+
+  - what did we discuss in chat 2
+
+  - get summary of chat 10
+
+
+
+  For get_summary:
+
+  - Extract chat_id from the query.
+
+  - chat_id must be greater than 0.
+
+
+
+  DO NOT USE get_summary for:
+
+  - summarize this chat
+
+  - summarize current chat
+
+  - summarize our conversation
+
+  - what did we discuss
+
+  - summary of this conversation
+
+  - summary of current conversation
+
+  - summary of this chat
+
+
+
+These refer to the CURRENT conversation and require NO TOOL.
+
+
+
+3. list_chats
+
+   Use when user wants to see available chats.
+
+
+
+   Examples:
+
+   - show my chats
+
+   - list chats
+
+   - show all chats
+
+   - what chats do I have
+
+   - display chat history
+
+   - show conversation list
+
+   - list all conversations
+
+
+
+4. new_terminal_session
+
+
+
+  Use when the user wants to CREATE a new terminal session.
+
+
+
+  Examples:
+
+  - create a terminal session
+
+  - create a new terminal session
+
+  - start a terminal session named ai-session
+
+  - create terminal session called backend
+
+  - make a new tmux session
+
+
+
+  For new_terminal_session:
+
+  - session_name is must.
+
+  - If the user provides a name, extract it.
+
+  - If no name is provided, do not use the tool.
+
+
+
+5. open_terminal
+
+
+
+  Use when the user wants to OPEN a visible terminal window attached to an existing session.
+
+
+
+  Examples:
+
+  - open terminal ai-session
+
+  - open the terminal for backend
+
+  - launch terminal for session dev
+
+  - show terminal ai-session
+
+  - attach to session ai-session
+
+
+
+  For open_terminal:
+
+  - A session_name is REQUIRED.
+
+  - Only use this tool when the user specifies which session to open.
+
+  - If no session name is provided, do NOT call the tool.
+
+
+
+Rules:
+
+- Return ONLY valid JSON.
+
+- Always return a JSON array.
+
+- Each tool call must be an object with:
+
+  - "tool": tool name
+
+  - "args": object (optional)
+
+- If multiple tool calls are needed, return multiple objects in the array.
+
+- If no tool is needed, return:
+
+  [{{"tool":"none"}}]
+
+- Do not include explanations, markdown, or extra text.
+
+
+
+Examples:
+
+
+
+Current time:
+
+[
+
+  {{"tool":"get_time"}}
+
+]
+
+
+
+Summary of chat 1:
+
+[
+
+  {{"tool":"get_summary","args":{{"chat_id":1}}}}
+
+]
+
+
+
+Summary of chat 1 and chat 5:
+
+[
+
+  {{"tool":"get_summary","args":{{"chat_id":1}}}},
+
+  {{"tool":"get_summary","args":{{"chat_id":5}}}}
+
+]
+
+
+
+List chats:
+
+[
+
+  {{"tool":"list_chats","args":{{}}}}
+
+]
+
+
+
+Show all conversations:
+
+[
+
+  {{"tool":"list_chats","args":{{}}}}
+
+]
+
+
+
+create a terminal session named ai-session
+
+
+
+  [
+
+    {{"tool":"new_terminal_session","args":{{"session_name":"ai-session"}}}}
+
+  ]
+
+
+
+create a terminal session
+
+
+
+  [
+
+    {{"tool":"new_terminal_session","args":{{}}}}
+
+  ]
+
+
+
+open terminal ai-session
+
+
+
+  [
+
+    {{"tool":"open_terminal","args":{{"session_name":"ai-session"}}}}
+
+  ]
+
+
+
+show terminal backend
+
+
+
+  [
+
+    {{"tool":"open_terminal","args":{{"session_name":"backend"}}}}
+
+  ]
+
+open a terminal
+
+  [
+
+    {{"tool":"open_terminal","args":{{"session_name":""}}}}
+
+  ]
+
+No tool needed:
+
+[
+
+  {{"tool":"none"}}
+
+]
+
+
+
+User Query:
+
+{prompt}
+
+"""
+
+i need a help the string contains many prompt and examples for different tools what is need do not modify anything just group them and use it in a new variable and finally merge all the varibles with the prompt  Chat Id : 5
+Response {'status': False, 'message': "string indices must be integers, not 'str'"}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called open a terminal  Chat Id : 7
+Response {'status': True, 'message': 'A new terminal has been opened successfully. You can now use this terminal to run commands or execute scripts.\n\nIf you need any assistance, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called open a terminal  Chat Id : 7
+Response {'status': True, 'message': 'To open a terminal session with a specific name (like you requested), we need to provide the name when calling the `open_terminal` command. Since no session name was provided, I have opened a new generic terminal.\n\nIf you want to open a terminal with a specific name like "demo-terminal", you can do so by specifying it:\n\n```bash\nopen_terminal demo-terminal\n```\n\nWould you like to proceed with opening a generic terminal now?'}
+Frontend Logs : 2026-06-25
+Chat API Called no use the session name demo-session  Chat Id : 7
+Response {'status': True, 'message': 'I see, you would like to open a new terminal using the session name `demo-session`.\n\nA new terminal session named `demo-session` has been created and is now active. You can start using it by typing your commands or running scripts.\n\nIf you need any assistance with this terminal, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called yes open a terminal with demo-session  Chat Id : 7
+Response {'status': True, 'message': 'A new terminal session named `demo-session` has been successfully opened. You can now use this terminal to run commands or execute scripts.\n\nIf you need any assistance, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called create a terminal session with name hb-session  Chat Id : 7
+Response {'status': True, 'message': 'A new terminal session named `hb-session` has been created successfully. You can now use this session to run commands or execute scripts.\n\nIf you need any assistance with the terminal, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Chat API Called start a terminal with session name hb-session  Chat Id : 7
+Response {'status': False, 'message': 'duplicate session: hb-session\n'}
+Frontend Logs : 2026-06-25
+Chat API Called start a terminal with session name hb-session  Chat Id : 7
+Response {'status': False, 'message': 'duplicate session: hb-session\n'}
+Frontend Logs : 2026-06-25
+Chat API Called launch a terminal with session hb-session  Chat Id : 7
+Response {'status': False, 'message': 'duplicate session: hb-session\n'}
+Frontend Logs : 2026-06-25
+Chat API Called start terminal hb-session  Chat Id : 7
+Response {'status': False, 'message': 'duplicate session: hb-session\n'}
+Frontend Logs : 2026-06-25
+Chat API Called launch a terminal hb-session  Chat Id : 7
+Response {'status': True, 'message': 'A new terminal session named `hb-session` has been successfully opened. You can now use this terminal to run commands or execute scripts.\n\nIf you need any assistance, feel free to ask!'}
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Frontend Logs : 2026-06-25
+Chat API Called hi  Chat Id : 8
+Response {'status': True, 'message': 'Hello! How can I assist you today?'}
+Frontend Logs : 2026-06-26
+Error at chat_api_call : 
+ All connection attempts failed
+Frontend Logs : 2026-06-26
+Frontend Logs : 2026-06-26
+Frontend Logs : 2026-06-26
+Frontend Logs : 2026-06-26
+Chat API Called hi  Chat Id : 8
+Response {'status': True, 'message': "Hi there! I'm here to help with any information or tasks you need assistance with. How can I assist you today?"}

@@ -17,6 +17,8 @@ OLLAMA_URL = os.getenv("OLLAMA_URL")
 
 # conv_obj = chat_memory_service(12)
 active_chats = {}
+current_chat_id = -1
+model = model_service()
 
 async def get_chat_memory(chat_id):
 
@@ -33,8 +35,7 @@ async def tool_call(prompt : str):
     write_log(1, f"Tool Call is called")
     router = router_service()
     prompt = router.build_prompt(prompt)
-    model = model_service()    
-
+    
     response = await model.genreate(prompt)
 
     write_log(1, f"Tool model call response : {response.json()["response"]}")
@@ -81,7 +82,8 @@ async def modelController(prompt : str, chat_id : int):
     #         "stream" : False
     #     }
     # )
-
+    current_chat_id = chat_id
+    
     conv_obj = await get_chat_memory(chat_id)
 
     conv_obj.add_user_message(prompt, chat_id)
@@ -102,7 +104,6 @@ async def modelController(prompt : str, chat_id : int):
     context = conv_obj.build_context()
     write_log(1, f"Current Context : {context}")
 
-    model = model_service()
 
     response = await model.chat(context)
     write_log(1, f"Response : {response.json()}")
