@@ -4,6 +4,7 @@ from dotenv import load_dotenv
 import asyncio
 import json
 import inspect
+import time
 
 from ..services.memory_service import chat_memory_service
 from ..services.model_service import model_service
@@ -35,9 +36,9 @@ async def tool_call(prompt : str):
     write_log(1, f"Tool Call is called")
     router = router_service()
     prompt = router.build_prompt(prompt)
-    
+    print("Tool call ", time.time())
     response = await model.genreate(prompt)
-
+    print("Tool finish", time.time())
     write_log(1, f"Tool model call response : {response.json()["response"]}")
 
     decision = json.loads(response.json()["response"])
@@ -83,7 +84,7 @@ async def modelController(prompt : str, chat_id : int):
     #     }
     # )
     current_chat_id = chat_id
-    
+    print("Entry ", time.time())
     conv_obj = await get_chat_memory(chat_id)
 
     conv_obj.add_user_message(prompt, chat_id)
@@ -104,8 +105,9 @@ async def modelController(prompt : str, chat_id : int):
     context = conv_obj.build_context()
     write_log(1, f"Current Context : {context}")
 
-
+    print("Model Call ", time.time())
     response = await model.chat(context)
+    print("Model Finish ", time.time())
     write_log(1, f"Response : {response.json()}")
 
     data = response.json()
