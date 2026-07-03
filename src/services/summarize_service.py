@@ -5,109 +5,109 @@ from ..repository.chat_repository import Chat_repository
 model = model_service()
 class summary_service:
     
-    async def summarize(self, old_summary,messages, chat_id):
-      text = ""
+      async def summarize(self, old_summary,messages, chat_id):
+            text = ""
 
-      for msg in messages:
-         text += f"{msg['role']}: {msg['content']}\n"
+            for msg in messages:
+                  text += f"{msg['role']}: {msg['content']}\n"
 
-      prompt = f"""
-You are an expert conversation summarizer for a personal AI assistant.
+            prompt = f"""
+            You are an expert conversation summarizer for a personal AI assistant.
 
-Current Memory:
-{old_summary}
+            Current Memory:
+            {old_summary}
 
-Recent Conversation:
-{text}
+            Recent Conversation:
+            {text}
 
-Your task is to analyze the conversation and produce a concise memory summary.
+            Your task is to analyze the conversation and produce a concise memory summary.
 
-Focus on extracting:
+            Focus on extracting:
 
-1. User Goals
-- Long-term objectives
-- Ongoing tasks or projects
-- Problems the user is trying to solve
+            1. User Goals
+            - Long-term objectives
+            - Ongoing tasks or projects
+            - Problems the user is trying to solve
 
-2. User Interests
-- Topics the user frequently discusses
-- Technologies, hobbies, domains, or fields of interest
+            2. User Interests
+            - Topics the user frequently discusses
+            - Technologies, hobbies, domains, or fields of interest
 
-3. User Preferences
-- Preferred tools, frameworks, workflows, communication styles, etc.
+            3. User Preferences
+            - Preferred tools, frameworks, workflows, communication styles, etc.
 
-4. Recurring Topics
-- Subjects appearing repeatedly across messages
+            4. Recurring Topics
+            - Subjects appearing repeatedly across messages
 
-5. Active Projects
-- Current applications, systems, products, or initiatives the user is working on
+            5. Active Projects
+            - Current applications, systems, products, or initiatives the user is working on
 
-Rules:
-- Summarize, do not copy conversation messages.
-- Do not include assistant responses unless they reveal user intent.
-- Ignore one-off factual questions.
-- Ignore definitions, explanations, and general knowledge requests.
-- Ignore temporary details unless they are part of an ongoing project.
-- Merge similar information into a single concise statement.
-- Keep the memory compact and useful for future conversations.
-- If no new long-term information is found, return the existing memory unchanged.
+            Rules:
+            - Summarize, do not copy conversation messages.
+            - Do not include assistant responses unless they reveal user intent.
+            - Ignore one-off factual questions.
+            - Ignore definitions, explanations, and general knowledge requests.
+            - Ignore temporary details unless they are part of an ongoing project.
+            - Merge similar information into a single concise statement.
+            - Keep the memory compact and useful for future conversations.
+            - If no new long-term information is found, return the existing memory unchanged.
 
-Output Format:
+            Output Format:
 
-User Goals:
-- ...
+            User Goals:
+            - ...
 
-Active Projects:
-- ...
+            Active Projects:
+            - ...
 
-Interests:
-- ...
+            Interests:
+            - ...
 
-Preferences:
-- ...
+            Preferences:
+            - ...
 
-Recurring Topics:
-- ...
+            Recurring Topics:
+            - ...
 
-Updated Memory Summary:
-<final concise memory paragraph>
-"""
-      summary = await model.genreate(prompt)
+            Updated Memory Summary:
+            <final concise memory paragraph>
+            """
+            summary = await model.genreate(prompt)
 
-      write_log(1, f"Summary Text : {text}")
-      write_log(1, f"summary : {summary.json()['response']}")
+            write_log(1, f"Summary Text : {text}")
+            write_log(1, f"summary : {summary.json()['response']}")
 
-      repo = Chat_repository()
-      await repo.update_chat_summary(summary.json()['response'], chat_id)
+            repo = Chat_repository()
+            await repo.update_chat_summary(summary.json()['response'], chat_id)
 
-      return summary.json()["response"]
-    
-    async def generate_title(self, messages):
-      text = ""
+            return summary.json()["response"]
 
-      for msg in messages:
-         text += f"{msg['role']} : {msg['content']}\n"
-      
-      prompt = f"""
-You are an AI assistant that generates concise chat titles.
+      async def generate_title(self, messages):
+            text = ""
 
-Based on the conversation provided, generate a short and descriptive title that captures the main topic or intent of the discussion.
+            for msg in messages:
+                  text += f"{msg['role']} : {msg['content']}\n"
+            
+            prompt = f"""
+      You are an AI assistant that generates concise chat titles.
 
-Rules:
-- Return ONLY the title.
-- Do NOT include quotes, markdown, prefixes, explanations, or additional text.
-- Keep the title between 3 and 5 words.
-- Use title case when appropriate.
-- Focus on the primary subject of the conversation.
-- If multiple topics are discussed, choose the most recent or dominant one.
+      Based on the conversation provided, generate a short and descriptive title that captures the main topic or intent of the discussion.
 
-Conversation:
-{text}
+      Rules:
+      - Return ONLY the title.
+      - Do NOT include quotes, markdown, prefixes, explanations, or additional text.
+      - Keep the title between 3 and 5 words.
+      - Use title case when appropriate.
+      - Focus on the primary subject of the conversation.
+      - If multiple topics are discussed, choose the most recent or dominant one.
 
-Title:
-"""
-      title_response = await model.genreate(prompt)
+      Conversation:
+      {text}
 
-      write_log(1, f"Title generated : {title_response.json()['response']}")
+      Title:
+      """
+            title_response = await model.genreate(prompt)
 
-      return title_response.json()["response"]
+            write_log(1, f"Title generated : {title_response.json()['response']}")
+
+            return title_response.json()["response"]

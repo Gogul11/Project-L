@@ -11,7 +11,7 @@ from ..services.model_service import model_service
 from ..log_service import write_log
 from .chat_controller import load_chat
 from ..services.router_service import router_service
-from ..services.tool_service import TOOLS
+from ..services.tool_service import TOOLS,get_tool_schema
 
 load_dotenv()
 OLLAMA_URL = os.getenv("OLLAMA_URL")
@@ -32,87 +32,61 @@ async def get_chat_memory(chat_id):
 
     return memory
 
-async def tool_call(prompt : str):
-    write_log(1, f"Tool Call is called")
-    router = router_service()
-    prompt = router.build_prompt(prompt)
-    print("Tool call ", time.time())
-    response = await model.genreate(prompt)
-    print("Tool finish", time.time())
-    write_log(1, f"Tool model call response : {response.json()["response"]}")
-
-    decision = json.loads(response.json()["response"])
-
-    tools_used = []
-
-    for d in decision:
-        tool_name = d["tool"]
-
-        if tool_name == "none":
-            return None
-        
-        if tool_name not in TOOLS:
-            write_log(1, f"Unknown tool: {tool_name}")
-            continue
-        
-        tool_fn = TOOLS[tool_name]
-
-        args = d.get("args", {})
-
-        if inspect.iscoroutinefunction(tool_fn):
-            result = await tool_fn(**args)
-        else:
-            result = tool_fn(**args)
-        
-        write_log(1, f"Tool response Tool name : {tool_name}, response : {result}")
-
-        tools_used.append({
-                "tool" : tool_name,
-                "result" : result
-            })
-    
-    return tools_used if tools_used else None
 
 async def modelController(prompt : str, chat_id : int):
 
-    # response = requests.post(
-    #     OLLAMA_URL,
-    #     json={
-    #         "model" : "qwen-local:latest",
-    #         "prompt" : prompt,
-    #         "stream" : False
-    #     }
-    # )
+
     current_chat_id = chat_id
     print("Entry ", time.time())
     conv_obj = await get_chat_memory(chat_id)
 
-    conv_obj.add_user_message(prompt, chat_id)
-
-    tool_result = await tool_call(prompt)
-
-    if tool_result:
-        tool_message = {
-            "role": "system",
-            "content": f"Tool result: {tool_result}"
-        }
-        conv_obj.conversation.append(tool_message)
+    await conv_obj.add_user_message(prompt, chat_id)
 
     write_log(1, f"chat Id : {chat_id} \n Prompt : {prompt}")
 
     # conv_obj.update_summary_if_needed()
 
-    context = conv_obj.build_context()
+    context = await conv_obj.build_context()
     write_log(1, f"Current Context : {context}")
 
     print("Model Call ", time.time())
-    response = await model.chat(context)
+    response = await model.chat(context, tools=get_tool_schema())
     print("Model Finish ", time.time())
     write_log(1, f"Response : {response.json()}")
 
     data = response.json()
+    message = data["message"]
 
-    conv_obj.add_assistant_message(data["message"]["content"], chat_id)
+    if "tool_calls" in message:
+        for tool_call in message["tool_calls"]:
+            function = tool_call["function"]
+
+            tool_name = function["name"]
+            args = function["arguments"]
+
+            tool_fn = TOOLS[tool_name]["function"]
+
+            if inspect.iscoroutinefunction(tool_fn):
+                result = await tool_fn(**args)
+            else:
+                result = tool_fn(**args)
+
+            context.append(message)
+
+            context.append({
+                "role": "tool",
+                "name": tool_name,
+                "content": str(result)
+            })
+
+        response = await model.chat(
+            context,
+            tools=get_tool_schema()
+        )
+
+        data = response.json()
+
+    await conv_obj.add_assistant_message(data["message"]["content"], chat_id)
     asyncio.create_task(
         conv_obj.update_summary_if_needed(chat_id)
     ) 

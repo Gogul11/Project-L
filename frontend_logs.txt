@@ -2096,3 +2096,8 @@ Response {'status': True, 'message': 'It appears that the conversation has shift
 Audio API Called Chat Id : 12
 Response {'status': False, 'message': 'Session does not exist'}
 Frontend Logs : 2026-06-27
+Frontend Logs : 2026-07-01
+Frontend Logs : 2026-07-01
+Frontend Logs : 2026-07-01
+Frontend Logs : 2026-07-01
+Chat API Called hi  Chat Id : 13

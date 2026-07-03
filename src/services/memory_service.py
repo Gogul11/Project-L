@@ -7,26 +7,22 @@ from ..repository.chat_repository import Chat_repository
 
 repo = Chat_repository()
 class chat_memory_service:
-    conversation = []
-    MAX_MESSAGES = 20
-    THRESHOLD = 10
-    summary = ""
-    summary_running = False
-    title_fixed = False
-
     def __init__(self, msg_len):
         self.MAX_MESSAGES = msg_len
         self.THRESHOLD = msg_len // 2
         self.conversation = []
         self.summary = ""
-        self.summary_running = False
+        self.summary_running = asyncio.Lock()
         self.title_fixed = False
+        self.summary_service = summary_service()
+        self.memory_lock = asyncio.Lock()
 
-    def add_user_message(self, msg, chat_id):
-        self.conversation.append({
-            "role" : "user",
-            "content" : msg
-        })
+    async def add_user_message(self, msg, chat_id):
+        async with self.memory_lock:
+            self.conversation.append({
+                "role" : "user",
+                "content" : msg
+            })
 
         asyncio.create_task(
             repo.add_chat_message({
@@ -35,11 +31,12 @@ class chat_memory_service:
             }, chat_id)
         )
     
-    def add_assistant_message(self, msg, chat_id):
-        self.conversation.append({
-            "role" : "assistant",
-            "content" : msg
-        })
+    async def add_assistant_message(self, msg, chat_id):
+        async with self.memory_lock:
+            self.conversation.append({
+                "role" : "assistant",
+                "content" : msg
+            })
         
         asyncio.create_task(
             repo.add_chat_message({
@@ -52,44 +49,40 @@ class chat_memory_service:
         return self.conversation[-self.MAX_MESSAGES:]
     
     async def update_summary_if_needed(self, chat_id):
-        if self.summary_running:
-            return
-        
-        if not self.title_fixed and len(self.conversation) >= 6:
-            repo = Chat_repository()
-            if(await repo.get_chat_title(chat_id) == "New L"):
-                title_model = summary_service()
-                title = await title_model.generate_title(self.conversation)
+        async with self.summary_running:
+            if not self.title_fixed and len(self.conversation) >= 6:
+                if(await repo.get_chat_title(chat_id) == "New L"):
+                    title = await self.summary_service.generate_title(self.conversation)
 
-                await repo.update_chat_title(title, chat_id)
+                    await repo.update_chat_title(title, chat_id)
 
-            self.title_fixed = True
+                self.title_fixed = True
 
-
-        self.summary_running = True
-        try:
             if(len(self.conversation) >= self.MAX_MESSAGES):
                 write_log(1, "Summary Updated")
-                sum_mod = summary_service()
+               
                 
                 old_messages = self.conversation[:self.THRESHOLD]
-                new_summary = await sum_mod.summarize(self.summary, old_messages, chat_id)
+                new_summary = await self.summary_service.summarize(self.summary, old_messages, chat_id)
 
                 self.summary = new_summary
 
                 self.conversation = self.conversation[self.THRESHOLD:]
-        finally:
-            self.summary_running = False
+            
         
-    def build_context(self):
-        messages = []
-
-        if self.summary:
-            messages.append({
+    async def build_context(self):
+        async with self.memory_lock:
+            messages = [{
                 "role" : "system",
-                "content" : f"Conversation Summary :{self.summary}"
-            })
-        
-        messages.extend(self.get_conversation())
+                "content" : "Your name HAM and you are a helpful personal AI assistant. Be friendly, accurate, and concise. Use the conversation history to maintain context, ask for clarification when needed, and use available tools only when necessary. Never make up information or tool results."
+            }]
+
+            if self.summary:
+                messages.append({
+                    "role" : "system",
+                    "content" : f"Conversation Summary :{self.summary}"
+                })
+            
+            messages.extend(self.get_conversation())
 
         return messages

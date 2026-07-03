@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+   
+  --bg-primary: #09090b;      /* Deep Black */
+  --bg-secondary: #111118;    /* Card */
+  --bg-tertiary: #1b1b25;     /* Hover / Inputs */
+
+   
+  --purple: #7c3aed;
+  --purple-light: #9f67ff;
+  --purple-dark: #5b21b6;
+
+  --blue: #00b4ff;
+  --blue-light: #5fd7ff;
+  --blue-dark: #0088cc;
+
+  --gray-100: #f5f5f5;
+  --gray-300: #d4d4d8;
+  --gray-500: #71717a;
+  --gray-700: #3f3f46;
+  --gray-900: #18181b;
+
+  --text-primary: #ffffff;
+  --text-secondary: #d4d4d8;
+  --text-muted: #8b8b96;
+
+  --border: #2b2b36;
+
+   
+  --glow-purple: rgba(124, 58, 237, 0.35);
+  --glow-blue: rgba(0, 180, 255, 0.35);
+}
