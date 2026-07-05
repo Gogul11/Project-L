@@ -10,12 +10,14 @@ from ..tools.terminal_tool import (
 TOOLS = {
     "get_time": {
         "description": "Returns the current system date and time.",
+        "category" : "utility",
         "parameters": {},
         "function": get_time,
     },
 
     "get_summary": {
         "description": "Returns a summary of a chat using its chat ID.",
+        "category" : "utility",
         "parameters": {
             "chat_id": {
                 "type": "integer",
@@ -27,12 +29,14 @@ TOOLS = {
 
     "list_chats": {
         "description": "Returns the list of all available chats with their IDs and titles.",
+        "category" : "utility",
         "parameters": {},
         "function": list_chats,
     },
 
     "open_terminal": {
         "description": "Creates and opens a new terminal session.",
+        "category" : "terminal",
         "parameters": {
             "session_name": {
                 "type": "string",
@@ -43,7 +47,8 @@ TOOLS = {
     },
 
     "run_command": {
-        "description": "Executes a shell command inside an existing terminal session.",
+        "description": "Executes a shell command inside an existing terminal session. Do not create a new session",
+        "category" : "terminal",
         "parameters": {
             "command": {
                 "type": "string",
@@ -54,11 +59,13 @@ TOOLS = {
                 "description": "The name of the existing terminal session."
             }
         },
+        "required" : ["command"],
         "function": run_command,
     },
 
     "clear_terminal": {
         "description": "Closes or clears an existing terminal session.",
+        "category" : "terminal",
         "parameters": {
             "session_name": {
                 "type": "string",
@@ -78,10 +85,11 @@ def get_tool_schema():
             "function": {
                 "name": name,
                 "description": tool["description"],
+                "category" : tool["category"],
                 "parameters": {
                     "type": "object",
                     "properties": tool["parameters"],
-                    "required": list(tool["parameters"].keys())
+                    "required": tool.get("required", [])
                 }
             }
         })

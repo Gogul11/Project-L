@@ -24,6 +24,7 @@ def open_terminal(session_name=None):
 def run_command(command, session_name=None):
     if(session_name==None or session_name == ''):
         session_name = term.get_active_session()
+        print(session_name)
     
     term._run(["tmux", "send-keys", "-t", session_name, command, "Enter"])
     term.mark_active(session_name)

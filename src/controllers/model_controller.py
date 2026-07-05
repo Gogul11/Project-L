@@ -49,15 +49,21 @@ async def modelController(prompt : str, chat_id : int):
     context = await conv_obj.build_context()
     write_log(1, f"Current Context : {context}")
 
-    print("Model Call ", time.time())
-    response = await model.chat(context, tools=get_tool_schema())
-    print("Model Finish ", time.time())
-    write_log(1, f"Response : {response.json()}")
+    while True:
 
-    data = response.json()
-    message = data["message"]
+        print("Model Call ", time.time())
+        response = await model.chat(context, tools=get_tool_schema())
+        print("Model Finish ", time.time())
+        write_log(1, f"Response : {response.json()}")
 
-    if "tool_calls" in message:
+        data = response.json()
+        message = data["message"]
+
+        context.append(message)
+
+        if "tool_calls" not in message:
+            break
+
         for tool_call in message["tool_calls"]:
             function = tool_call["function"]
 
@@ -70,9 +76,9 @@ async def modelController(prompt : str, chat_id : int):
                 result = await tool_fn(**args)
             else:
                 result = tool_fn(**args)
-
-            context.append(message)
-
+            
+            write_log(1, f"Tool Result : {result}")
+            
             context.append({
                 "role": "tool",
                 "name": tool_name,
@@ -85,6 +91,7 @@ async def modelController(prompt : str, chat_id : int):
         )
 
         data = response.json()
+
 
     await conv_obj.add_assistant_message(data["message"]["content"], chat_id)
     asyncio.create_task(
