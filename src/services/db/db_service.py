@@ -31,4 +31,17 @@ CREATE TABLE IF NOT EXISTS chat_summaries(
     summary TEXT
 )
 """)
+
+cursor.execute("""
+CREATE TABLE IF NOT EXISTS jobs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+
+    type TEXT NOT NULL,
+
+    run_at DATETIME NOT NULL,
+
+    status TEXT NOT NULL DEFAULT 'pending',
+
+    payload TEXT NOT NULL
+);""")
 conn.commit()

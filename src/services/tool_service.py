@@ -6,6 +6,7 @@ from ..tools.terminal_tool import (
     run_command,
     clear_terminal,
 )
+from ..tools.reminder_tool import create_reminder
 
 TOOLS = {
     "get_time": {
@@ -74,6 +75,15 @@ TOOLS = {
         },
         "function": clear_terminal,
     },
+    # "create_reminder" : {
+    #     "description" : "Creates remainder of an task",
+    #     "category" : "user",
+    #     "parameters" : {
+    #         "chat_id" : {"type" : "string", "description" : "Id of chat"},
+    #         "message" : {"type" : "message", "description" : "User query"},
+    #         "minutes"
+    #     }
+    # }
 }
 
 def get_tool_schema():

@@ -5,6 +5,7 @@ import asyncio
 import json
 import inspect
 import time
+from datetime import datetime
 
 from ..services.memory_service import chat_memory_service
 from ..services.model_service import model_service
@@ -52,7 +53,13 @@ async def modelController(prompt : str, chat_id : int):
     while True:
 
         print("Model Call ", time.time())
+
+        context.append({
+            "role" : "time",
+            "time" : datetime.now().isoformat()
+        })
         response = await model.chat(context, tools=get_tool_schema())
+        
         print("Model Finish ", time.time())
         write_log(1, f"Response : {response.json()}")
 
@@ -78,13 +85,17 @@ async def modelController(prompt : str, chat_id : int):
                 result = tool_fn(**args)
             
             write_log(1, f"Tool Result : {result}")
-            
+
             context.append({
                 "role": "tool",
                 "name": tool_name,
                 "content": str(result)
             })
 
+        context.append({
+            "role" : "time",
+            "time" : datetime.now().isoformat()
+        })
         response = await model.chat(
             context,
             tools=get_tool_schema()
