@@ -3,13 +3,20 @@ from ..log_service import write_log
 from ..repository.chat_repository import Chat_repository
 
 model = model_service()
+role_map = {
+    "human": "user",
+    "ai": "assistant",
+    "system": "system",
+    "tool": "tool",
+}
 class summary_service:
     
       async def summarize(self, old_summary,messages, chat_id):
             text = ""
 
             for msg in messages:
-                  text += f"{msg['role']}: {msg['content']}\n"
+                  role = role_map.get(msg.type, msg.type)
+                  text += f"{role}: {msg.content}\n"
 
             prompt = f"""
             You are an expert conversation summarizer for a personal AI assistant.
@@ -75,18 +82,20 @@ class summary_service:
             summary = await model.genreate(prompt)
 
             write_log(1, f"Summary Text : {text}")
-            write_log(1, f"summary : {summary.json()['response']}")
+            write_log(1, f"summary : {summary.content}")
 
             repo = Chat_repository()
-            await repo.update_chat_summary(summary.json()['response'], chat_id)
+            await repo.update_chat_summary(summary.content, chat_id)
 
-            return summary.json()["response"]
+            return summary.content
 
+      #For generating title
       async def generate_title(self, messages):
             text = ""
 
             for msg in messages:
-                  text += f"{msg['role']} : {msg['content']}\n"
+                  role = role_map.get(msg.type, msg.type)
+                  text += f"{role}: {msg.content}\n"
             
             prompt = f"""
       You are an AI assistant that generates concise chat titles.
@@ -106,8 +115,8 @@ class summary_service:
 
       Title:
       """
-            title_response = await model.genreate(prompt)
+            title_response = await model.generate(prompt)
 
-            write_log(1, f"Title generated : {title_response.json()['response']}")
+            write_log(1, f"Title generated : {title_response.content}")
 
-            return title_response.json()["response"]
+            return title_response.content

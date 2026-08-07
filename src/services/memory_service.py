@@ -4,6 +4,12 @@ from .model_service import model_service
 from .summarize_service import summary_service
 from ..log_service import write_log
 from ..repository.chat_repository import Chat_repository
+from langchain_core.messages import (
+    HumanMessage,
+    AIMessage,
+    SystemMessage,
+    ToolMessage
+)
 
 repo = Chat_repository()
 class chat_memory_service:
@@ -19,10 +25,9 @@ class chat_memory_service:
 
     async def add_user_message(self, msg, chat_id):
         async with self.memory_lock:
-            self.conversation.append({
-                "role" : "user",
-                "content" : msg
-            })
+            self.conversation.append(
+                HumanMessage(msg)
+            )
 
         asyncio.create_task(
             repo.add_chat_message({
@@ -33,10 +38,9 @@ class chat_memory_service:
     
     async def add_assistant_message(self, msg, chat_id):
         async with self.memory_lock:
-            self.conversation.append({
-                "role" : "assistant",
-                "content" : msg
-            })
+            self.conversation.append(
+                AIMessage(msg)
+            )
         
         asyncio.create_task(
             repo.add_chat_message({
@@ -72,16 +76,25 @@ class chat_memory_service:
         
     async def build_context(self):
         async with self.memory_lock:
-            messages = [{
-                "role" : "system",
-                "content" : "Your name HAM and you are a helpful personal AI assistant. Be friendly, accurate, and concise. Use the conversation history to maintain context, ask for clarification when needed, and use available tools only when necessary. Never make up information or tool results."
-            }]
+            messages = [
+                SystemMessage(
+                    content="""
+    Your name is HAM.
+    You are a helpful personal AI assistant.
+    Be friendly, accurate and concise.
+    Use conversation history to maintain context.
+    Use tools only when necessary.
+    Never fabricate tool results.
+    """
+                )
+            ]
 
             if self.summary:
-                messages.append({
-                    "role" : "system",
-                    "content" : f"Conversation Summary :{self.summary}"
-                })
+                messages.append(
+                    SystemMessage(
+                        content=f"Conversation Summary :{self.summary}"
+                    )
+                )
             
             messages.extend(self.get_conversation())
 

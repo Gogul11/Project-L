@@ -1,42 +1,77 @@
 import subprocess
+from langchain.tools import tool
 
 from ..repository.terminal_repository import TerminalManager
 
 term = TerminalManager()
 
-def open_terminal(session_name=None):
-    if session_name == None or session_name == "":
+
+@tool
+def open_terminal(session_name: str | None = None):
+    """Open a terminal attached to the specified tmux session."""
+
+    if not session_name:
         return {
-            "Error" : "Session name must needed to open a terminal"
+            "error": "A session name is required to open a terminal."
         }
 
     res = term.create_session(session_name)
 
     subprocess.Popen([
-        "gnome-terminal", "--", "tmux", "attach", "-t", session_name
+        "gnome-terminal",
+        "--",
+        "tmux",
+        "attach",
+        "-t",
+        session_name,
     ])
 
-    return{
-        "status" : f"opened a terminal",
-        "res" : res
+    return {
+        "status": "Opened terminal.",
+        "result": res,
     }
 
-def run_command(command, session_name=None):
-    if(session_name==None or session_name == ''):
+
+@tool
+def run_command(command: str, session_name: str | None = None):
+    """Run a command in the specified tmux session."""
+
+    if not session_name:
         session_name = term.get_active_session()
-        print(session_name)
-    
-    term._run(["tmux", "send-keys", "-t", session_name, command, "Enter"])
+
+    if not session_name:
+        return {
+            "error": "No active session found."
+        }
+
+    term._run([
+        "tmux",
+        "send-keys",
+        "-t",
+        session_name,
+        command,
+        "Enter",
+    ])
+
     term.mark_active(session_name)
 
     return {
-        "status" : f"Executed command : {command}, session : {session_name}, Command successfully executed"
+        "status": "Command executed successfully.",
+        "command": command,
+        "session_name": session_name,
     }
 
-def clear_terminal(session_name=None):
-    if(session_name==None or session_name == ''):
+
+@tool
+def clear_terminal(session_name: str | None = None):
+    """Clear the specified tmux session."""
+
+    if not session_name:
         session_name = term.get_active_session()
 
-    res = term.clear_active_session(session_name)
+    if not session_name:
+        return {
+            "error": "No active session found."
+        }
 
-    return res
+    return term.clear_active_session(session_name)

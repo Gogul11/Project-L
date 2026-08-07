@@ -10,3 +10,6 @@ wheels/
 .venv
 
 .env
+
+backend_logs.txt
+frontent_long.txt
