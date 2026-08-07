@@ -12,4 +12,6 @@ wheels/
 .env
 
 backend_logs.txt
-frontent_long.txt
+frontend_logs.txt
+
+uv.lock
